@@ -1,0 +1,2043 @@
+{
+ "project": "Januaria CEMEI draft",
+ "start": "2026-01-05",
+ "finish": "2027-02-17",
+ "week": 6,
+ "locations": [
+  "Site",
+  "Building"
+ ],
+ "scale": 1.0,
+ "activities": [
+  {
+   "id": "000-Site",
+   "name": "Site running - Site",
+   "type": "site_running",
+   "loc": "Site",
+   "phase": "running",
+   "days": 351,
+   "start": "2026-01-05",
+   "finish": "2027-02-17",
+   "float": 0,
+   "amount": 437935.55,
+   "qty": {
+    "nr": 1.0,
+    "": 30.0
+   },
+   "lines": [
+    "1.6",
+    "1.7",
+    "1.8",
+    "1.9"
+   ],
+   "why": "running cost: spread over the whole job"
+  },
+  {
+   "id": "001-Site",
+   "name": "Mobilisation - Site",
+   "type": "mobilisation",
+   "loc": "Site",
+   "phase": "preliminaries",
+   "days": 54,
+   "start": "2026-01-05",
+   "finish": "2026-03-07",
+   "float": 0,
+   "amount": 63068.19,
+   "qty": {
+    "m2": 508.08,
+    "nr": 2.0,
+    "m": 254.0
+   },
+   "lines": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5"
+   ],
+   "why": "median span of 54 real 'mobilisation' groups on one floor/zone"
+  },
+  {
+   "id": "010-Building",
+   "name": "Excavation - Building",
+   "type": "excavation",
+   "loc": "Building",
+   "phase": "substructure",
+   "days": 21,
+   "start": "2026-03-09",
+   "finish": "2026-04-01",
+   "float": 0,
+   "amount": 8794.41,
+   "qty": {
+    "m2": 2972.9,
+    "m3": 148.76
+   },
+   "lines": [
+    "2.1",
+    "2.3",
+    "2.4",
+    "2.5"
+   ],
+   "why": "148.8 m3: one trade on one floor/zone, fit from 270 real groups in 3 schedules"
+  },
+  {
+   "id": "026-Site",
+   "name": "Drainage pipe - Site",
+   "type": "drainage_pipe",
+   "loc": "Site",
+   "phase": "services",
+   "days": 29,
+   "start": "2026-03-09",
+   "finish": "2026-04-10",
+   "float": 248,
+   "amount": 35084.99,
+   "qty": {
+    "m": 365.2,
+    "nr": 109.0
+   },
+   "lines": [
+    "13.1.1",
+    "13.1.2",
+    "13.1.3",
+    "13.1.4",
+    "13.1.5",
+    "13.1.6",
+    "13.1.7",
+    "13.1.8",
+    "13.1.9",
+    "13.1.10",
+    "13.1.11",
+    "13.1.12",
+    "13.1.13",
+    "13.1.14",
+    "13.1.15",
+    "13.2.1",
+    "13.2.2"
+   ],
+   "why": "median span of 1560 real 'drainage_pipe' groups on one floor/zone"
+  },
+  {
+   "id": "020-Building",
+   "name": "Footing - Building",
+   "type": "footing",
+   "loc": "Building",
+   "phase": "substructure",
+   "days": 25,
+   "start": "2026-04-02",
+   "finish": "2026-04-30",
+   "float": 0,
+   "amount": 107512.86,
+   "qty": {
+    "m3": 61.24,
+    "m2": 261.05,
+    "kg": 1513.07
+   },
+   "lines": [
+    "3.1.1",
+    "3.1.2",
+    "3.2.1",
+    "3.2.2",
+    "3.2.3",
+    "3.2.4",
+    "3.2.5",
+    "3.2.6",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.4",
+    "3.3.5",
+    "3.3.6",
+    "3.3.7",
+    "3.3.8",
+    "3.3.9"
+   ],
+   "why": "1,513.1 kg: one trade on one floor/zone, fit from 72 real groups in 3 schedules"
+  },
+  {
+   "id": "063-Site",
+   "name": "Tank - Site",
+   "type": "tank",
+   "loc": "Site",
+   "phase": "services",
+   "days": 20,
+   "start": "2026-04-11",
+   "finish": "2026-05-04",
+   "float": 248,
+   "amount": 26460.96,
+   "qty": {
+    "nr": 3.0
+   },
+   "lines": [
+    "14.2.1",
+    "14.2.2",
+    "14.2.3"
+   ],
+   "why": "median span of 102 real 'tank' groups on one floor/zone"
+  },
+  {
+   "id": "040-Building",
+   "name": "Column - Building",
+   "type": "column",
+   "loc": "Building",
+   "phase": "superstructure",
+   "days": 32,
+   "start": "2026-04-23",
+   "finish": "2026-05-29",
+   "float": 80,
+   "amount": 77027.22,
+   "qty": {
+    "m2": 605.94,
+    "kg": 2488.16,
+    "m3": 29.76
+   },
+   "lines": [
+    "4.1.1",
+    "4.1.2",
+    "4.1.3",
+    "4.1.4",
+    "4.1.5"
+   ],
+   "why": "2,488.2 kg: one trade on one floor/zone, fit from 94 real groups in 3 schedules"
+  },
+  {
+   "id": "022-Building",
+   "name": "Tie beam - Building",
+   "type": "tie_beam",
+   "loc": "Building",
+   "phase": "substructure",
+   "days": 35,
+   "start": "2026-05-01",
+   "finish": "2026-06-10",
+   "float": 0,
+   "amount": 234963.81,
+   "qty": {
+    "m2": 1864.1,
+    "kg": 6480.7,
+    "m3": 108.4
+   },
+   "lines": [
+    "4.2.1",
+    "4.2.2",
+    "4.2.3",
+    "4.2.4",
+    "4.2.5",
+    "4.2.6",
+    "4.2.7",
+    "4.2.8",
+    "4.2.9",
+    "4.2.10"
+   ],
+   "why": "108.4 m3: one trade on one floor/zone, fit from 67 real groups in 3 schedules"
+  },
+  {
+   "id": "025-Building",
+   "name": "Waterproofing - Building",
+   "type": "waterproofing",
+   "loc": "Building",
+   "phase": "substructure",
+   "days": 22,
+   "start": "2026-06-11",
+   "finish": "2026-07-06",
+   "float": 0,
+   "amount": 44657.1,
+   "qty": {
+    "m2": 1084.7
+   },
+   "lines": [
+    "8.1"
+   ],
+   "why": "1,084.7 m2: one trade on one floor/zone, fit from 229 real groups in 8 schedules"
+  },
+  {
+   "id": "026-Building",
+   "name": "Drainage pipe - Building",
+   "type": "drainage_pipe",
+   "loc": "Building",
+   "phase": "services",
+   "days": 29,
+   "start": "2026-06-11",
+   "finish": "2026-07-14",
+   "float": 0,
+   "amount": 52230.92,
+   "qty": {
+    "m": 996.2,
+    "nr": 913.0
+   },
+   "lines": [
+    "14.1.1",
+    "14.1.2",
+    "14.1.3",
+    "14.1.4",
+    "14.1.5",
+    "14.1.6",
+    "14.1.7",
+    "14.1.8",
+    "14.1.9",
+    "14.1.10",
+    "14.1.11",
+    "14.1.12",
+    "14.1.13",
+    "14.1.14",
+    "14.1.15",
+    "14.1.16",
+    "14.1.17",
+    "14.1.18",
+    "14.1.19",
+    "14.1.20",
+    "14.1.21",
+    "14.1.22",
+    "14.1.23",
+    "14.1.24",
+    "14.1.25",
+    "14.1.26",
+    "14.1.27",
+    "14.1.28",
+    "14.1.29",
+    "14.3.1",
+    "14.3.2",
+    "14.3.3",
+    "14.3.4",
+    "14.3.5",
+    "14.3.6",
+    "14.3.7",
+    "14.3.8",
+    "14.3.9",
+    "14.3.10",
+    "14.3.11"
+   ],
+   "why": "median span of 1560 real 'drainage_pipe' groups on one floor/zone"
+  },
+  {
+   "id": "030-Building",
+   "name": "Backfill - Building",
+   "type": "backfill",
+   "loc": "Building",
+   "phase": "substructure",
+   "days": 26,
+   "start": "2026-07-04",
+   "finish": "2026-08-03",
+   "float": 0,
+   "amount": 58096.59,
+   "qty": {
+    "m3": 916.38
+   },
+   "lines": [
+    "2.2",
+    "2.6",
+    "2.7"
+   ],
+   "why": "916.4 m3: one trade on one floor/zone, fit from 171 real groups in 4 schedules"
+  },
+  {
+   "id": "035-Building",
+   "name": "Sog - Building",
+   "type": "sog",
+   "loc": "Building",
+   "phase": "substructure",
+   "days": 24,
+   "start": "2026-08-04",
+   "finish": "2026-08-31",
+   "float": 0,
+   "amount": 114065.0,
+   "qty": {
+    "m2": 2789.42,
+    "m3": 181.32
+   },
+   "lines": [
+    "4.6.1.1",
+    "4.6.1.2",
+    "4.6.1.3",
+    "4.6.1.4"
+   ],
+   "why": "2,789.4 m2: one trade on one floor/zone, fit from 78 real groups in 5 schedules"
+  },
+  {
+   "id": "045-Building",
+   "name": "Slab - Building",
+   "type": "slab",
+   "loc": "Building",
+   "phase": "superstructure",
+   "days": 23,
+   "start": "2026-08-04",
+   "finish": "2026-08-29",
+   "float": 5,
+   "amount": 11262.19,
+   "qty": {
+    "m2": 37.8,
+    "kg": 519.9,
+    "m3": 7.1
+   },
+   "lines": [
+    "4.4.1",
+    "4.4.2",
+    "4.4.3",
+    "4.4.4",
+    "4.4.5",
+    "4.4.6",
+    "4.4.7"
+   ],
+   "why": "519.9 kg: one trade on one floor/zone, fit from 74 real groups in 3 schedules"
+  },
+  {
+   "id": "050-Building",
+   "name": "Masonry - Building",
+   "type": "masonry",
+   "loc": "Building",
+   "phase": "envelope",
+   "days": 22,
+   "start": "2026-08-04",
+   "finish": "2026-08-28",
+   "float": 17,
+   "amount": 132380.9,
+   "qty": {
+    "m": 844.82,
+    "m2": 1756.02
+   },
+   "lines": [
+    "4.3.1",
+    "4.3.2",
+    "4.3.3",
+    "4.3.4",
+    "4.3.5",
+    "4.3.6",
+    "5.1.1",
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4",
+    "5.2.5",
+    "5.2.6"
+   ],
+   "why": "1,756.0 m2: one trade on one floor/zone, fit from 616 real groups in 7 schedules"
+  },
+  {
+   "id": "046-Building",
+   "name": "Steel frame - Building",
+   "type": "steel_frame",
+   "loc": "Building",
+   "phase": "superstructure",
+   "days": 28,
+   "start": "2026-08-31",
+   "finish": "2026-10-01",
+   "float": 16,
+   "amount": 257151.18,
+   "qty": {
+    "kg": 19006.0
+   },
+   "lines": [
+    "4.5.1"
+   ],
+   "why": "median span of 203 real 'steel_frame' groups on one floor/zone"
+  },
+  {
+   "id": "047-Building",
+   "name": "Conduit - Building",
+   "type": "conduit",
+   "loc": "Building",
+   "phase": "services",
+   "days": 15,
+   "start": "2026-09-01",
+   "finish": "2026-09-17",
+   "float": 0,
+   "amount": 83381.61,
+   "qty": {
+    "nr": 4926.0,
+    "m": 2330.7,
+    "kg": 254.0
+   },
+   "lines": [
+    "18.1.1",
+    "18.1.2",
+    "18.2.1",
+    "18.2.2",
+    "18.2.3",
+    "18.2.4",
+    "18.2.5",
+    "18.2.6",
+    "18.2.7",
+    "18.2.8",
+    "18.2.9",
+    "18.2.10",
+    "18.3.1",
+    "18.3.2",
+    "18.3.3",
+    "18.3.4",
+    "18.3.5",
+    "18.3.6",
+    "18.3.7",
+    "18.3.8",
+    "18.3.9",
+    "18.3.10",
+    "18.3.11",
+    "18.3.12",
+    "18.3.13",
+    "18.3.14",
+    "18.3.15",
+    "18.3.16",
+    "18.3.17",
+    "18.5.1",
+    "18.5.2",
+    "18.5.3",
+    "18.8.1",
+    "18.8.2",
+    "18.8.3",
+    "18.8.4",
+    "18.8.5",
+    "18.8.6",
+    "18.8.7",
+    "18.8.8",
+    "18.8.9",
+    "18.8.10",
+    "18.8.11",
+    "18.8.12",
+    "18.9.1",
+    "18.9.2",
+    "18.9.3",
+    "18.9.4",
+    "18.9.5",
+    "18.9.6",
+    "18.9.7",
+    "18.9.8",
+    "18.9.9",
+    "18.9.10",
+    "18.10.1",
+    "18.10.2",
+    "18.10.3"
+   ],
+   "why": "median span of 1345 real 'conduit' groups on one floor/zone"
+  },
+  {
+   "id": "060-Building",
+   "name": "Plaster - Building",
+   "type": "plaster",
+   "loc": "Building",
+   "phase": "finishes",
+   "days": 29,
+   "start": "2026-09-18",
+   "finish": "2026-10-21",
+   "float": 0,
+   "amount": 221877.48,
+   "qty": {
+    "m2": 9160.44
+   },
+   "lines": [
+    "9.1.1",
+    "9.1.2",
+    "9.1.3",
+    "9.1.4",
+    "9.1.5"
+   ],
+   "why": "9,160.4 m2: one trade on one floor/zone, fit from 549 real groups in 3 schedules"
+  },
+  {
+   "id": "052-Building",
+   "name": "Roof - Building",
+   "type": "roof",
+   "loc": "Building",
+   "phase": "envelope",
+   "days": 5,
+   "start": "2026-10-02",
+   "finish": "2026-10-07",
+   "float": 114,
+   "amount": 311491.57,
+   "qty": {
+    "m2": 1474.96,
+    "m": 850.57
+   },
+   "lines": [
+    "6.6.5",
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6"
+   ],
+   "why": "default 5 days: no real evidence for this type"
+  },
+  {
+   "id": "055-Building",
+   "name": "Water pipe - Building",
+   "type": "water_pipe",
+   "loc": "Building",
+   "phase": "services",
+   "days": 30,
+   "start": "2026-10-02",
+   "finish": "2026-11-05",
+   "float": 17,
+   "amount": 66567.81,
+   "qty": {
+    "m": 842.4,
+    "nr": 998.0
+   },
+   "lines": [
+    "12.1.1",
+    "12.1.2",
+    "12.1.3",
+    "12.1.4",
+    "12.1.5",
+    "12.1.6",
+    "12.1.7",
+    "12.1.8",
+    "12.1.9",
+    "12.1.10",
+    "12.1.11",
+    "12.1.12",
+    "12.1.13",
+    "12.1.14",
+    "12.1.15",
+    "12.1.16",
+    "12.1.17",
+    "12.1.18",
+    "12.1.19",
+    "12.1.20",
+    "12.1.21",
+    "12.1.22",
+    "12.1.23",
+    "12.1.24",
+    "12.1.25",
+    "12.1.26",
+    "12.1.27",
+    "12.1.28",
+    "12.1.29",
+    "12.1.30",
+    "12.1.31",
+    "12.1.32",
+    "12.1.33",
+    "12.1.34",
+    "12.1.35",
+    "12.1.36",
+    "12.1.37",
+    "12.2.1",
+    "12.2.2",
+    "12.2.3",
+    "12.2.4",
+    "12.2.5",
+    "12.2.6",
+    "12.2.7"
+   ],
+   "why": "median span of 4290 real 'water_pipe' groups on one floor/zone"
+  },
+  {
+   "id": "062-Building",
+   "name": "Screed - Building",
+   "type": "screed",
+   "loc": "Building",
+   "phase": "finishes",
+   "days": 15,
+   "start": "2026-10-02",
+   "finish": "2026-10-19",
+   "float": 35,
+   "amount": 72555.64,
+   "qty": {
+    "m2": 2146.95
+   },
+   "lines": [
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "8.6",
+    "10.1.1",
+    "10.1.5"
+   ],
+   "why": "median span of 142 real 'screed' groups on one floor/zone"
+  },
+  {
+   "id": "067-Building",
+   "name": "Data - Building",
+   "type": "data",
+   "loc": "Building",
+   "phase": "services",
+   "days": 28,
+   "start": "2026-10-02",
+   "finish": "2026-11-03",
+   "float": 91,
+   "amount": 55499.34,
+   "qty": {
+    "nr": 2061.0,
+    "kg": 39.24,
+    "m": 1648.4
+   },
+   "lines": [
+    "20.1.1",
+    "20.1.2",
+    "20.1.3",
+    "20.1.4",
+    "20.1.5",
+    "20.1.6",
+    "20.1.7",
+    "20.1.8",
+    "20.1.9",
+    "20.2.1",
+    "20.2.2",
+    "20.2.3",
+    "20.2.4",
+    "20.2.5",
+    "20.2.6",
+    "20.2.7",
+    "20.3.1",
+    "20.3.2",
+    "20.3.3",
+    "20.4.1",
+    "20.4.2",
+    "20.5.1",
+    "20.5.2",
+    "20.5.3",
+    "20.5.4",
+    "20.5.5",
+    "20.5.6",
+    "20.5.7",
+    "20.5.8",
+    "20.5.9",
+    "20.5.10",
+    "20.6.1"
+   ],
+   "why": "median span of 28 real 'data' groups on one floor/zone"
+  },
+  {
+   "id": "069-Building",
+   "name": "Lightning - Building",
+   "type": "lightning",
+   "loc": "Building",
+   "phase": "services",
+   "days": 5,
+   "start": "2026-10-02",
+   "finish": "2026-10-07",
+   "float": 114,
+   "amount": 28322.01,
+   "qty": {
+    "nr": 378.0,
+    "m": 430.0
+   },
+   "lines": [
+    "22.1",
+    "22.2",
+    "22.3",
+    "22.4",
+    "22.5",
+    "22.6",
+    "22.7"
+   ],
+   "why": "default 5 days: no real evidence for this type"
+  },
+  {
+   "id": "071-Building",
+   "name": "Gas - Building",
+   "type": "gas",
+   "loc": "Building",
+   "phase": "services",
+   "days": 5,
+   "start": "2026-10-02",
+   "finish": "2026-10-07",
+   "float": 114,
+   "amount": 4216.67,
+   "qty": {
+    "nr": 33.0,
+    "m": 53.0
+   },
+   "lines": [
+    "16.1",
+    "16.2",
+    "16.3",
+    "16.4",
+    "16.5",
+    "16.6",
+    "16.7",
+    "16.8",
+    "16.9",
+    "16.10",
+    "16.11",
+    "16.12"
+   ],
+   "why": "default 5 days: no real evidence for this type"
+  },
+  {
+   "id": "086-Site",
+   "name": "External paving - Site",
+   "type": "external_paving",
+   "loc": "Site",
+   "phase": "external",
+   "days": 22,
+   "start": "2026-10-02",
+   "finish": "2026-10-27",
+   "float": 46,
+   "amount": 84574.01,
+   "qty": {
+    "m2": 1591.21,
+    "m3": 86.73,
+    "m": 66.56
+   },
+   "lines": [
+    "4.6.2.1",
+    "4.6.2.2",
+    "4.6.2.3",
+    "4.6.2.4",
+    "10.2.1",
+    "10.2.2",
+    "10.2.3",
+    "10.2.4",
+    "10.2.5",
+    "10.2.6",
+    "10.2.8",
+    "11.3.1",
+    "11.3.2",
+    "11.3.3",
+    "11.4.1",
+    "11.4.2",
+    "11.4.3",
+    "11.4.4",
+    "11.4.5",
+    "11.4.6",
+    "11.4.7"
+   ],
+   "why": "median span of 184 real 'external_paving' groups on one floor/zone"
+  },
+  {
+   "id": "064-Building",
+   "name": "Wiring - Building",
+   "type": "wiring",
+   "loc": "Building",
+   "phase": "services",
+   "days": 80,
+   "start": "2026-10-22",
+   "finish": "2027-01-22",
+   "float": 0,
+   "amount": 163835.57,
+   "qty": {
+    "m": 11413.0
+   },
+   "lines": [
+    "18.4.1",
+    "18.4.2",
+    "18.4.3",
+    "18.4.4",
+    "18.4.5",
+    "18.4.6",
+    "18.4.7",
+    "18.4.8",
+    "18.4.9",
+    "18.4.10",
+    "18.4.11",
+    "18.4.12",
+    "18.4.13",
+    "18.4.14",
+    "18.4.15",
+    "18.4.16",
+    "18.4.17"
+   ],
+   "why": "11,413.0 m: one trade on one floor/zone, fit from 85 real groups in 3 schedules"
+  },
+  {
+   "id": "065-Building",
+   "name": "Windows - Building",
+   "type": "windows",
+   "loc": "Building",
+   "phase": "finishes",
+   "days": 21,
+   "start": "2026-10-22",
+   "finish": "2026-11-14",
+   "float": 3,
+   "amount": 141821.3,
+   "qty": {
+    "m2": 235.83
+   },
+   "lines": [
+    "6.4.1",
+    "6.4.2",
+    "6.4.3",
+    "6.4.4",
+    "6.4.5",
+    "6.4.6",
+    "6.4.7",
+    "6.4.8",
+    "6.4.9",
+    "6.4.10",
+    "6.4.11",
+    "6.4.12",
+    "6.4.13",
+    "6.4.14",
+    "6.4.15",
+    "6.4.16",
+    "6.4.17",
+    "6.6.3",
+    "6.6.11",
+    "6.6.12"
+   ],
+   "why": "median span of 181 real 'windows' groups on one floor/zone"
+  },
+  {
+   "id": "068-Building",
+   "name": "Fire - Building",
+   "type": "fire",
+   "loc": "Building",
+   "phase": "services",
+   "days": 25,
+   "start": "2026-10-22",
+   "finish": "2026-11-19",
+   "float": 34,
+   "amount": 57292.61,
+   "qty": {
+    "nr": 267.0,
+    "m": 107.55,
+    "m2": 12.0
+   },
+   "lines": [
+    "17.1.1",
+    "17.1.2",
+    "17.2.1",
+    "17.2.2",
+    "17.3.1",
+    "17.3.2",
+    "17.3.3",
+    "17.3.4",
+    "17.3.5",
+    "17.3.6",
+    "17.3.7",
+    "17.3.8",
+    "17.3.9",
+    "17.3.10",
+    "17.3.11",
+    "17.3.12",
+    "17.3.13",
+    "17.3.14",
+    "17.4.1",
+    "17.4.2",
+    "17.4.3",
+    "17.4.4",
+    "17.4.5",
+    "17.4.6",
+    "17.4.7",
+    "17.4.8",
+    "17.4.9",
+    "17.4.10",
+    "17.4.11",
+    "17.4.12",
+    "17.4.13",
+    "17.4.14",
+    "17.4.15",
+    "17.4.16",
+    "17.4.17",
+    "17.4.18",
+    "17.4.19",
+    "17.4.20",
+    "17.4.21",
+    "17.4.22",
+    "17.4.23",
+    "17.4.24",
+    "17.4.25",
+    "17.4.26",
+    "17.4.27",
+    "17.4.28",
+    "17.4.29",
+    "17.4.30",
+    "17.4.31",
+    "17.4.32",
+    "17.4.33",
+    "17.4.34",
+    "17.4.35",
+    "17.5.1",
+    "17.5.2",
+    "17.5.3"
+   ],
+   "why": "median span of 1839 real 'fire' groups on one floor/zone"
+  },
+  {
+   "id": "070-Building",
+   "name": "Tiling - Building",
+   "type": "tiling",
+   "loc": "Building",
+   "phase": "finishes",
+   "days": 49,
+   "start": "2026-10-22",
+   "finish": "2026-12-17",
+   "float": 36,
+   "amount": 232876.3,
+   "qty": {
+    "m2": 2227.41,
+    "m": 386.98
+   },
+   "lines": [
+    "9.1.6",
+    "9.1.7",
+    "9.1.8",
+    "9.1.9",
+    "9.1.10",
+    "10.1.2",
+    "10.1.3",
+    "10.1.4",
+    "10.1.6",
+    "10.1.7",
+    "10.1.8",
+    "10.1.9",
+    "10.1.10",
+    "10.1.11",
+    "10.1.12"
+   ],
+   "why": "2,227.4 m2: one trade on one floor/zone, fit from 605 real groups in 7 schedules"
+  },
+  {
+   "id": "087-Site",
+   "name": "Fence - Site",
+   "type": "fence",
+   "loc": "Site",
+   "phase": "external",
+   "days": 30,
+   "start": "2026-10-28",
+   "finish": "2026-12-01",
+   "float": 46,
+   "amount": 191357.85,
+   "qty": {
+    "m2": 2956.14,
+    "m3": 75.65,
+    "kg": 2341.57,
+    "m": 349.5
+   },
+   "lines": [
+    "6.6.6",
+    "6.6.7",
+    "6.6.8",
+    "6.6.9",
+    "6.6.10",
+    "24.1.1",
+    "24.1.2",
+    "24.1.3",
+    "24.2.1",
+    "24.2.2",
+    "24.2.3",
+    "24.2.4",
+    "24.2.5",
+    "24.2.6",
+    "24.2.7",
+    "24.2.8",
+    "24.3.1.1",
+    "24.3.1.2",
+    "24.3.1.3",
+    "24.3.1.4",
+    "24.3.1.5",
+    "24.3.2.1",
+    "24.3.2.2",
+    "24.3.2.3",
+    "24.3.2.4",
+    "24.3.2.5",
+    "24.3.2.6",
+    "24.3.2.7",
+    "24.3.2.8",
+    "24.4.1",
+    "24.5.1",
+    "24.5.2",
+    "24.6.1",
+    "24.6.2",
+    "24.6.3",
+    "24.6.4",
+    "24.6.5",
+    "24.7.1",
+    "24.7.2"
+   ],
+   "why": "median span of 195 real 'fence' groups on one floor/zone"
+  },
+  {
+   "id": "063-Building",
+   "name": "Tank - Building",
+   "type": "tank",
+   "loc": "Building",
+   "phase": "services",
+   "days": 20,
+   "start": "2026-11-06",
+   "finish": "2026-11-28",
+   "float": 60,
+   "amount": 48766.57,
+   "qty": {
+    "nr": 24.0
+   },
+   "lines": [
+    "12.3.1",
+    "12.4.1",
+    "12.4.2",
+    "12.4.3",
+    "12.4.4"
+   ],
+   "why": "median span of 102 real 'tank' groups on one floor/zone"
+  },
+  {
+   "id": "066-Building",
+   "name": "Hvac - Building",
+   "type": "hvac",
+   "loc": "Building",
+   "phase": "services",
+   "days": 66,
+   "start": "2026-11-16",
+   "finish": "2027-01-30",
+   "float": 3,
+   "amount": 33139.23,
+   "qty": {
+    "m": 601.3,
+    "nr": 49.0
+   },
+   "lines": [
+    "19.1.1",
+    "19.1.2",
+    "19.1.3",
+    "19.1.4",
+    "19.1.5",
+    "19.2.1",
+    "19.2.2",
+    "19.2.3",
+    "19.2.4",
+    "21.1",
+    "21.2",
+    "21.3"
+   ],
+   "why": "601.3 m: one trade on one floor/zone, fit from 84 real groups in 3 schedules"
+  },
+  {
+   "id": "072-Building",
+   "name": "Ceiling - Building",
+   "type": "ceiling",
+   "loc": "Building",
+   "phase": "finishes",
+   "days": 43,
+   "start": "2026-11-16",
+   "finish": "2027-01-04",
+   "float": 4,
+   "amount": 141161.49,
+   "qty": {
+    "m2": 1208.59
+   },
+   "lines": [
+    "9.1.13",
+    "9.1.14"
+   ],
+   "why": "median span of 1515 real 'ceiling' groups on one floor/zone"
+  },
+  {
+   "id": "075-Building",
+   "name": "Doors - Building",
+   "type": "doors",
+   "loc": "Building",
+   "phase": "finishes",
+   "days": 44,
+   "start": "2026-11-16",
+   "finish": "2027-01-05",
+   "float": 17,
+   "amount": 164124.88,
+   "qty": {
+    "nr": 54.0,
+    "m2": 423.15
+   },
+   "lines": [
+    "6.1.1",
+    "6.1.2",
+    "6.1.3",
+    "6.1.4",
+    "6.1.5",
+    "6.1.6",
+    "6.2.1",
+    "6.2.2",
+    "6.2.3",
+    "6.2.4",
+    "6.3.1",
+    "6.3.2",
+    "6.3.3",
+    "6.3.4",
+    "6.3.5",
+    "6.3.6",
+    "6.3.7",
+    "6.5.1",
+    "6.5.2",
+    "6.6.1",
+    "6.6.2"
+   ],
+   "why": "median span of 1478 real 'doors' groups on one floor/zone"
+  },
+  {
+   "id": "080-Building",
+   "name": "Painting - Building",
+   "type": "painting",
+   "loc": "Building",
+   "phase": "finishes",
+   "days": 77,
+   "start": "2026-11-16",
+   "finish": "2027-02-12",
+   "float": 4,
+   "amount": 152068.08,
+   "qty": {
+    "m2": 8656.79
+   },
+   "lines": [
+    "11.1.1",
+    "11.1.2",
+    "11.1.3",
+    "11.1.4",
+    "11.1.5",
+    "11.1.6",
+    "11.1.7",
+    "11.1.8",
+    "11.2.1",
+    "11.2.2",
+    "11.5.2"
+   ],
+   "why": "8,656.8 m2: one trade on one floor/zone, fit from 660 real groups in 3 schedules"
+  },
+  {
+   "id": "088-Site",
+   "name": "Landscape - Site",
+   "type": "landscape",
+   "loc": "Site",
+   "phase": "external",
+   "days": 21,
+   "start": "2026-12-02",
+   "finish": "2026-12-25",
+   "float": 46,
+   "amount": 33222.2,
+   "qty": {
+    "m2": 730.2,
+    "nr": 4.0
+   },
+   "lines": [
+    "10.2.7",
+    "23.1",
+    "23.10",
+    "23.11",
+    "23.12",
+    "23.13"
+   ],
+   "why": "median span of 56 real 'landscape' groups on one floor/zone"
+  },
+  {
+   "id": "081-Building",
+   "name": "Panel board - Building",
+   "type": "panel_board",
+   "loc": "Building",
+   "phase": "services",
+   "days": 20,
+   "start": "2027-01-05",
+   "finish": "2027-01-27",
+   "float": 0,
+   "amount": 30210.41,
+   "qty": {
+    "nr": 161.0
+   },
+   "lines": [
+    "18.7.1",
+    "18.7.2",
+    "18.7.3",
+    "18.7.4",
+    "18.7.5",
+    "18.7.6",
+    "18.7.7",
+    "18.7.8",
+    "18.7.9",
+    "18.7.10",
+    "18.7.11",
+    "18.7.12",
+    "18.7.13",
+    "18.7.14",
+    "18.7.15",
+    "18.7.16",
+    "18.7.17",
+    "18.7.18",
+    "18.7.19",
+    "18.7.20",
+    "18.7.21",
+    "18.7.22",
+    "18.7.23",
+    "18.12.1",
+    "18.12.2"
+   ],
+   "why": "median span of 1640 real 'panel_board' groups on one floor/zone"
+  },
+  {
+   "id": "078-Building",
+   "name": "Joinery - Building",
+   "type": "joinery",
+   "loc": "Building",
+   "phase": "finishes",
+   "days": 11,
+   "start": "2027-01-06",
+   "finish": "2027-01-18",
+   "float": 17,
+   "amount": 202124.97,
+   "qty": {
+    "m2": 325.83,
+    "m": 451.26,
+    "nr": 301.0
+   },
+   "lines": [
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "6.6.4",
+    "6.6.13",
+    "9.1.11",
+    "9.1.12",
+    "23.2",
+    "23.3",
+    "23.4",
+    "23.5",
+    "23.6",
+    "23.7",
+    "23.8",
+    "23.9"
+   ],
+   "why": "median span of 699 real 'joinery' groups on one floor/zone"
+  },
+  {
+   "id": "082-Building",
+   "name": "Sanitary - Building",
+   "type": "sanitary",
+   "loc": "Building",
+   "phase": "services",
+   "days": 17,
+   "start": "2027-01-27",
+   "finish": "2027-02-15",
+   "float": 0,
+   "amount": 86862.78,
+   "qty": {
+    "nr": 536.0,
+    "m2": 16.9
+   },
+   "lines": [
+    "15.1",
+    "15.2",
+    "15.3",
+    "15.4",
+    "15.5",
+    "15.6",
+    "15.7",
+    "15.8",
+    "15.9",
+    "15.10",
+    "15.11",
+    "15.12",
+    "15.13",
+    "15.14",
+    "15.15",
+    "15.16",
+    "15.17",
+    "15.18",
+    "15.19",
+    "15.20",
+    "15.21",
+    "15.22",
+    "15.23",
+    "15.24",
+    "15.25",
+    "15.26",
+    "15.27",
+    "15.28",
+    "15.29",
+    "15.30",
+    "15.31",
+    "15.32",
+    "15.33",
+    "15.34",
+    "15.35",
+    "15.36"
+   ],
+   "why": "median span of 412 real 'sanitary' groups on one floor/zone"
+  },
+  {
+   "id": "084-Building",
+   "name": "Light fixture - Building",
+   "type": "light_fixture",
+   "loc": "Building",
+   "phase": "services",
+   "days": 19,
+   "start": "2027-01-27",
+   "finish": "2027-02-17",
+   "float": 0,
+   "amount": 57608.95,
+   "qty": {
+    "nr": 196.0
+   },
+   "lines": [
+    "18.11.1",
+    "18.11.2",
+    "18.11.3",
+    "18.11.4",
+    "18.11.5",
+    "18.11.6",
+    "18.11.7",
+    "18.11.8"
+   ],
+   "why": "median span of 1149 real 'light_fixture' groups on one floor/zone"
+  },
+  {
+   "id": "085-Building",
+   "name": "Wiring device - Building",
+   "type": "wiring_device",
+   "loc": "Building",
+   "phase": "services",
+   "days": 12,
+   "start": "2027-02-01",
+   "finish": "2027-02-13",
+   "float": 3,
+   "amount": 7819.08,
+   "qty": {
+    "nr": 425.0
+   },
+   "lines": [
+    "18.6.1",
+    "18.6.2",
+    "18.6.3",
+    "18.6.4",
+    "18.6.5",
+    "18.6.6",
+    "18.6.7",
+    "18.6.8",
+    "18.6.9",
+    "18.6.10",
+    "18.6.11",
+    "18.6.12"
+   ],
+   "why": "median span of 1148 real 'wiring_device' groups on one floor/zone"
+  },
+  {
+   "id": "090-Building",
+   "name": "Testing - Building",
+   "type": "testing",
+   "loc": "Building",
+   "phase": "handover",
+   "days": 9,
+   "start": "2027-02-01",
+   "finish": "2027-02-10",
+   "float": 6,
+   "amount": 4825.7,
+   "qty": {
+    "m2": 1551.99
+   },
+   "lines": [
+    "25.1",
+    "25.2"
+   ],
+   "why": "median span of 1983 real 'testing' groups on one floor/zone"
+  }
+ ],
+ "links": [
+  {
+   "pred": "047-Building",
+   "succ": "064-Building",
+   "type": "SS",
+   "lag": 14,
+   "why": "real schedules: 4451 links conduit->wiring, 203 the other way; starts 93% into it"
+  },
+  {
+   "pred": "064-Building",
+   "succ": "072-Building",
+   "type": "SS",
+   "lag": 5,
+   "why": "real schedules: 3987 links wiring->ceiling, 49 the other way; starts 6% into it"
+  },
+  {
+   "pred": "066-Building",
+   "succ": "072-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 2181 links hvac->ceiling, 86 the other way; starts 0% into it"
+  },
+  {
+   "pred": "055-Building",
+   "succ": "072-Building",
+   "type": "SS",
+   "lag": 7,
+   "why": "real schedules: 1885 links water_pipe->ceiling, 180 the other way; starts 22% into it"
+  },
+  {
+   "pred": "080-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 1874 links painting->testing, 58 the other way; starts 0% into it"
+  },
+  {
+   "pred": "060-Building",
+   "succ": "064-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 1768 links plaster->wiring, 0 the other way"
+  },
+  {
+   "pred": "072-Building",
+   "succ": "080-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 1746 links ceiling->painting, 248 the other way; starts 0% into it"
+  },
+  {
+   "pred": "070-Building",
+   "succ": "075-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 1606 links tiling->doors, 182 the other way; starts 0% into it"
+  },
+  {
+   "pred": "050-Building",
+   "succ": "060-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 1567 links masonry->plaster, 3 the other way"
+  },
+  {
+   "pred": "045-Building",
+   "succ": "050-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 1494 links slab->masonry, 191 the other way; starts 0% into it"
+  },
+  {
+   "pred": "050-Building",
+   "succ": "064-Building",
+   "type": "SS",
+   "lag": 14,
+   "why": "real schedules: 1373 links masonry->wiring, 4 the other way; starts 65% into it"
+  },
+  {
+   "pred": "064-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 33,
+   "why": "real schedules: 1368 links wiring->testing, 132 the other way; starts 41% into it"
+  },
+  {
+   "pred": "047-Building",
+   "succ": "060-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 1367 links conduit->plaster, 35 the other way"
+  },
+  {
+   "pred": "081-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 4,
+   "why": "real schedules: 1354 links panel_board->testing, 243 the other way; starts 21% into it"
+  },
+  {
+   "pred": "064-Building",
+   "succ": "081-Building",
+   "type": "SS",
+   "lag": 64,
+   "why": "real schedules: 1253 links wiring->panel_board, 570 the other way; starts 80% into it"
+  },
+  {
+   "pred": "064-Building",
+   "succ": "084-Building",
+   "type": "SS",
+   "lag": 70,
+   "why": "real schedules: 1196 links wiring->light_fixture, 354 the other way; starts 88% into it"
+  },
+  {
+   "pred": "026-Building",
+   "succ": "072-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 1082 links drainage_pipe->ceiling, 147 the other way; starts 0% into it"
+  },
+  {
+   "pred": "064-Building",
+   "succ": "085-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 666 links wiring->wiring_device, 20 the other way"
+  },
+  {
+   "pred": "072-Building",
+   "succ": "084-Building",
+   "type": "SS",
+   "lag": 30,
+   "why": "real schedules: 640 links ceiling->light_fixture, 172 the other way; starts 70% into it"
+  },
+  {
+   "pred": "026-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 628 links drainage_pipe->testing, 208 the other way; starts 0% into it"
+  },
+  {
+   "pred": "072-Building",
+   "succ": "075-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 600 links ceiling->doors, 18 the other way; starts 0% into it"
+  },
+  {
+   "pred": "075-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 7,
+   "why": "real schedules: 589 links doors->testing, 0 the other way; starts 17% into it"
+  },
+  {
+   "pred": "068-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 10,
+   "why": "real schedules: 581 links fire->testing, 35 the other way; starts 39% into it"
+  },
+  {
+   "pred": "070-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 522 links tiling->testing, 98 the other way; starts 0% into it"
+  },
+  {
+   "pred": "070-Building",
+   "succ": "082-Building",
+   "type": "SS",
+   "lag": 25,
+   "why": "real schedules: 471 links tiling->sanitary, 0 the other way; starts 51% into it"
+  },
+  {
+   "pred": "060-Building",
+   "succ": "070-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 456 links plaster->tiling, 2 the other way"
+  },
+  {
+   "pred": "045-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 431 links slab->testing, 129 the other way; starts 0% into it"
+  },
+  {
+   "pred": "020-Building",
+   "succ": "040-Building",
+   "type": "SS",
+   "lag": 18,
+   "why": "real schedules: 398 links footing->column, 67 the other way; starts 71% into it"
+  },
+  {
+   "pred": "066-Building",
+   "succ": "085-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 376 links hvac->wiring_device, 153 the other way"
+  },
+  {
+   "pred": "082-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 371 links sanitary->testing, 0 the other way; starts 0% into it"
+  },
+  {
+   "pred": "055-Building",
+   "succ": "064-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 343 links water_pipe->wiring, 93 the other way; starts 0% into it"
+  },
+  {
+   "pred": "045-Building",
+   "succ": "064-Building",
+   "type": "SS",
+   "lag": 16,
+   "why": "real schedules: 343 links slab->wiring, 129 the other way; starts 70% into it"
+  },
+  {
+   "pred": "075-Building",
+   "succ": "082-Building",
+   "type": "SS",
+   "lag": 35,
+   "why": "real schedules: 324 links doors->sanitary, 67 the other way; starts 80% into it"
+  },
+  {
+   "pred": "085-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 289 links wiring_device->testing, 9 the other way; starts 0% into it"
+  },
+  {
+   "pred": "010-Building",
+   "succ": "020-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 287 links excavation->footing, 28 the other way"
+  },
+  {
+   "pred": "060-Building",
+   "succ": "065-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 280 links plaster->windows, 0 the other way"
+  },
+  {
+   "pred": "045-Building",
+   "succ": "075-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 267 links slab->doors, 129 the other way; starts 0% into it"
+  },
+  {
+   "pred": "026-Building",
+   "succ": "060-Building",
+   "type": "SS",
+   "lag": 1,
+   "why": "real schedules: 266 links drainage_pipe->plaster, 76 the other way; starts 5% into it"
+  },
+  {
+   "pred": "070-Building",
+   "succ": "084-Building",
+   "type": "SS",
+   "lag": 47,
+   "why": "real schedules: 260 links tiling->light_fixture, 1 the other way; starts 96% into it"
+  },
+  {
+   "pred": "062-Building",
+   "succ": "070-Building",
+   "type": "SS",
+   "lag": 11,
+   "why": "real schedules: 252 links screed->tiling, 1 the other way; starts 76% into it"
+  },
+  {
+   "pred": "078-Building",
+   "succ": "090-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 241 links joinery->testing, 0 the other way"
+  },
+  {
+   "pred": "066-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 240 links hvac->testing, 42 the other way; starts 0% into it"
+  },
+  {
+   "pred": "070-Building",
+   "succ": "081-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 221 links tiling->panel_board, 58 the other way; starts 0% into it"
+  },
+  {
+   "pred": "081-Building",
+   "succ": "082-Building",
+   "type": "SS",
+   "lag": 19,
+   "why": "real schedules: 207 links panel_board->sanitary, 0 the other way; starts 96% into it"
+  },
+  {
+   "pred": "055-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 199 links water_pipe->testing, 64 the other way; starts 0% into it"
+  },
+  {
+   "pred": "075-Building",
+   "succ": "078-Building",
+   "type": "SS",
+   "lag": 44,
+   "why": "real schedules: 188 links doors->joinery, 9 the other way; starts 99% into it"
+  },
+  {
+   "pred": "060-Building",
+   "succ": "068-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 184 links plaster->fire, 2 the other way"
+  },
+  {
+   "pred": "022-Building",
+   "succ": "035-Building",
+   "type": "SS",
+   "lag": 34,
+   "why": "real schedules: 179 links tie_beam->sog, 58 the other way; starts 96% into it"
+  },
+  {
+   "pred": "047-Building",
+   "succ": "072-Building",
+   "type": "SS",
+   "lag": 7,
+   "why": "real schedules: 164 links conduit->ceiling, 0 the other way; starts 47% into it"
+  },
+  {
+   "pred": "025-Building",
+   "succ": "026-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 146 links waterproofing->drainage_pipe, 10 the other way; starts 0% into it"
+  },
+  {
+   "pred": "030-Building",
+   "succ": "035-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 135 links backfill->sog, 1 the other way"
+  },
+  {
+   "pred": "040-Building",
+   "succ": "050-Building",
+   "type": "SS",
+   "lag": 24,
+   "why": "real schedules: 127 links column->masonry, 25 the other way; starts 76% into it"
+  },
+  {
+   "pred": "075-Building",
+   "succ": "084-Building",
+   "type": "SS",
+   "lag": 37,
+   "why": "real schedules: 107 links doors->light_fixture, 27 the other way; starts 83% into it"
+  },
+  {
+   "pred": "082-Building",
+   "succ": "084-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 96 links sanitary->light_fixture, 25 the other way; starts 0% into it"
+  },
+  {
+   "pred": "030-Building",
+   "succ": "045-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 79 links backfill->slab, 10 the other way"
+  },
+  {
+   "pred": "035-Building",
+   "succ": "047-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 77 links sog->conduit, 0 the other way"
+  },
+  {
+   "pred": "026-Building",
+   "succ": "080-Building",
+   "type": "SS",
+   "lag": 22,
+   "why": "real schedules: 76 links drainage_pipe->painting, 35 the other way; starts 75% into it"
+  },
+  {
+   "pred": "062-Building",
+   "succ": "080-Building",
+   "type": "SS",
+   "lag": 7,
+   "why": "real schedules: 75 links screed->painting, 0 the other way; starts 47% into it"
+  },
+  {
+   "pred": "046-Building",
+   "succ": "066-Building",
+   "type": "SS",
+   "lag": 9,
+   "why": "real schedules: 65 links steel_frame->hvac, 0 the other way; starts 31% into it"
+  },
+  {
+   "pred": "026-Building",
+   "succ": "030-Building",
+   "type": "SS",
+   "lag": 20,
+   "why": "real schedules: 58 links drainage_pipe->backfill, 28 the other way; starts 70% into it"
+  },
+  {
+   "pred": "046-Building",
+   "succ": "060-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 56 links steel_frame->plaster, 0 the other way; starts 0% into it"
+  },
+  {
+   "pred": "022-Building",
+   "succ": "045-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 55 links tie_beam->slab, 22 the other way; starts 0% into it"
+  },
+  {
+   "pred": "055-Building",
+   "succ": "063-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 46 links water_pipe->tank, 9 the other way"
+  },
+  {
+   "pred": "045-Building",
+   "succ": "078-Building",
+   "type": "SS",
+   "lag": 20,
+   "why": "real schedules: 42 links slab->joinery, 0 the other way; starts 87% into it"
+  },
+  {
+   "pred": "055-Building",
+   "succ": "075-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 41 links water_pipe->doors, 2 the other way; starts 0% into it"
+  },
+  {
+   "pred": "010-Building",
+   "succ": "064-Building",
+   "type": "SS",
+   "lag": 5,
+   "why": "real schedules: 34 links excavation->wiring, 0 the other way; starts 23% into it"
+  },
+  {
+   "pred": "025-Building",
+   "succ": "030-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 32 links waterproofing->backfill, 0 the other way; starts 0% into it"
+  },
+  {
+   "pred": "040-Building",
+   "succ": "047-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 28 links column->conduit, 0 the other way"
+  },
+  {
+   "pred": "063-Building",
+   "succ": "090-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 28 links tank->testing, 0 the other way"
+  },
+  {
+   "pred": "020-Building",
+   "succ": "063-Building",
+   "type": "SS",
+   "lag": 16,
+   "why": "real schedules: 25 links footing->tank, 3 the other way; starts 64% into it"
+  },
+  {
+   "pred": "045-Building",
+   "succ": "047-Building",
+   "type": "SS",
+   "lag": 19,
+   "why": "real schedules: 24 links slab->conduit, 11 the other way; starts 84% into it"
+  },
+  {
+   "pred": "020-Building",
+   "succ": "022-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 23 links footing->tie_beam, 1 the other way"
+  },
+  {
+   "pred": "025-Building",
+   "succ": "090-Building",
+   "type": "SS",
+   "lag": 0,
+   "why": "real schedules: 22 links waterproofing->testing, 0 the other way; starts 0% into it"
+  },
+  {
+   "pred": "065-Building",
+   "succ": "066-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "real schedules: 22 links windows->hvac, 0 the other way"
+  },
+  {
+   "pred": "068-Building",
+   "succ": "075-Building",
+   "type": "SS",
+   "lag": 4,
+   "why": "real schedules: 20 links fire->doors, 7 the other way; starts 14% into it"
+  },
+  {
+   "pred": "022-Building",
+   "succ": "025-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "default order of work (no learnt link)"
+  },
+  {
+   "pred": "045-Building",
+   "succ": "046-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "default order of work (no learnt link)"
+  },
+  {
+   "pred": "046-Building",
+   "succ": "052-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "follows this floor's structure"
+  },
+  {
+   "pred": "046-Building",
+   "succ": "055-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "follows this floor's structure"
+  },
+  {
+   "pred": "046-Building",
+   "succ": "067-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "follows this floor's structure"
+  },
+  {
+   "pred": "046-Building",
+   "succ": "069-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "follows this floor's structure"
+  },
+  {
+   "pred": "046-Building",
+   "succ": "071-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "follows this floor's structure"
+  },
+  {
+   "pred": "046-Building",
+   "succ": "062-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "follows this floor's structure"
+  },
+  {
+   "pred": "001-Site",
+   "succ": "010-Building",
+   "type": "FS",
+   "lag": 0,
+   "why": "site set-up comes first"
+  },
+  {
+   "pred": "001-Site",
+   "succ": "026-Site",
+   "type": "FS",
+   "lag": 0,
+   "why": "site set-up comes first"
+  },
+  {
+   "pred": "046-Building",
+   "succ": "086-Site",
+   "type": "FS",
+   "lag": 0,
+   "why": "external works follow the building's structure"
+  },
+  {
+   "pred": "026-Site",
+   "succ": "063-Site",
+   "type": "FS",
+   "lag": 0,
+   "why": "site works in order"
+  },
+  {
+   "pred": "086-Site",
+   "succ": "087-Site",
+   "type": "FS",
+   "lag": 0,
+   "why": "site works in order"
+  },
+  {
+   "pred": "087-Site",
+   "succ": "088-Site",
+   "type": "FS",
+   "lag": 0,
+   "why": "site works in order"
+  }
+ ],
+ "unplaced": []
+}

@@ -1,0 +1,42 @@
+id,name,days,start,finish,float,amount,predecessors,duration source
+000-Site,Site running - Site,351,2026-01-05,2027-02-17,0,437935.55,,running cost: spread over the whole job
+001-Site,Mobilisation - Site,54,2026-01-05,2026-03-07,0,63068.19,,median span of 54 real 'mobilisation' groups on one floor/zone
+010-Building,Excavation - Building,21,2026-03-09,2026-04-01,0,8794.41,001-Site,"148.8 m3: one trade on one floor/zone, fit from 270 real groups in 3 schedules"
+026-Site,Drainage pipe - Site,29,2026-03-09,2026-04-10,248,35084.99,001-Site,median span of 1560 real 'drainage_pipe' groups on one floor/zone
+020-Building,Footing - Building,25,2026-04-02,2026-04-30,0,107512.86,010-Building,"1,513.1 kg: one trade on one floor/zone, fit from 72 real groups in 3 schedules"
+063-Site,Tank - Site,20,2026-04-11,2026-05-04,248,26460.96,026-Site,median span of 102 real 'tank' groups on one floor/zone
+040-Building,Column - Building,32,2026-04-23,2026-05-29,80,77027.22,020-Building SS+18,"2,488.2 kg: one trade on one floor/zone, fit from 94 real groups in 3 schedules"
+022-Building,Tie beam - Building,35,2026-05-01,2026-06-10,0,234963.81,020-Building,"108.4 m3: one trade on one floor/zone, fit from 67 real groups in 3 schedules"
+025-Building,Waterproofing - Building,22,2026-06-11,2026-07-06,0,44657.1,022-Building,"1,084.7 m2: one trade on one floor/zone, fit from 229 real groups in 8 schedules"
+026-Building,Drainage pipe - Building,29,2026-06-11,2026-07-14,0,52230.92,025-Building SS+0,median span of 1560 real 'drainage_pipe' groups on one floor/zone
+030-Building,Backfill - Building,26,2026-07-04,2026-08-03,0,58096.59,026-Building SS+20; 025-Building SS+0,"916.4 m3: one trade on one floor/zone, fit from 171 real groups in 4 schedules"
+035-Building,Sog - Building,24,2026-08-04,2026-08-31,0,114065.0,022-Building SS+34; 030-Building,"2,789.4 m2: one trade on one floor/zone, fit from 78 real groups in 5 schedules"
+045-Building,Slab - Building,23,2026-08-04,2026-08-29,5,11262.19,030-Building; 022-Building SS+0,"519.9 kg: one trade on one floor/zone, fit from 74 real groups in 3 schedules"
+050-Building,Masonry - Building,22,2026-08-04,2026-08-28,17,132380.9,045-Building SS+0; 040-Building SS+24,"1,756.0 m2: one trade on one floor/zone, fit from 616 real groups in 7 schedules"
+046-Building,Steel frame - Building,28,2026-08-31,2026-10-01,16,257151.18,045-Building,median span of 203 real 'steel_frame' groups on one floor/zone
+047-Building,Conduit - Building,15,2026-09-01,2026-09-17,0,83381.61,035-Building; 040-Building; 045-Building SS+19,median span of 1345 real 'conduit' groups on one floor/zone
+060-Building,Plaster - Building,29,2026-09-18,2026-10-21,0,221877.48,050-Building; 047-Building; 026-Building SS+1; 046-Building SS+0,"9,160.4 m2: one trade on one floor/zone, fit from 549 real groups in 3 schedules"
+052-Building,Roof - Building,5,2026-10-02,2026-10-07,114,311491.57,046-Building,default 5 days: no real evidence for this type
+055-Building,Water pipe - Building,30,2026-10-02,2026-11-05,17,66567.81,046-Building,median span of 4290 real 'water_pipe' groups on one floor/zone
+062-Building,Screed - Building,15,2026-10-02,2026-10-19,35,72555.64,046-Building,median span of 142 real 'screed' groups on one floor/zone
+067-Building,Data - Building,28,2026-10-02,2026-11-03,91,55499.34,046-Building,median span of 28 real 'data' groups on one floor/zone
+069-Building,Lightning - Building,5,2026-10-02,2026-10-07,114,28322.01,046-Building,default 5 days: no real evidence for this type
+071-Building,Gas - Building,5,2026-10-02,2026-10-07,114,4216.67,046-Building,default 5 days: no real evidence for this type
+086-Site,External paving - Site,22,2026-10-02,2026-10-27,46,84574.01,046-Building,median span of 184 real 'external_paving' groups on one floor/zone
+064-Building,Wiring - Building,80,2026-10-22,2027-01-22,0,163835.57,047-Building SS+14; 060-Building; 050-Building SS+14; 055-Building SS+0; 045-Building SS+16; 010-Building SS+5,"11,413.0 m: one trade on one floor/zone, fit from 85 real groups in 3 schedules"
+065-Building,Windows - Building,21,2026-10-22,2026-11-14,3,141821.3,060-Building,median span of 181 real 'windows' groups on one floor/zone
+068-Building,Fire - Building,25,2026-10-22,2026-11-19,34,57292.61,060-Building,median span of 1839 real 'fire' groups on one floor/zone
+070-Building,Tiling - Building,49,2026-10-22,2026-12-17,36,232876.3,060-Building; 062-Building SS+11,"2,227.4 m2: one trade on one floor/zone, fit from 605 real groups in 7 schedules"
+087-Site,Fence - Site,30,2026-10-28,2026-12-01,46,191357.85,086-Site,median span of 195 real 'fence' groups on one floor/zone
+063-Building,Tank - Building,20,2026-11-06,2026-11-28,60,48766.57,055-Building; 020-Building SS+16,median span of 102 real 'tank' groups on one floor/zone
+066-Building,Hvac - Building,66,2026-11-16,2027-01-30,3,33139.23,046-Building SS+9; 065-Building,"601.3 m: one trade on one floor/zone, fit from 84 real groups in 3 schedules"
+072-Building,Ceiling - Building,43,2026-11-16,2027-01-04,4,141161.49,064-Building SS+5; 066-Building SS+0; 055-Building SS+7; 026-Building SS+0; 047-Building SS+7,median span of 1515 real 'ceiling' groups on one floor/zone
+075-Building,Doors - Building,44,2026-11-16,2027-01-05,17,164124.88,070-Building SS+0; 072-Building SS+0; 045-Building SS+0; 055-Building SS+0; 068-Building SS+4,median span of 1478 real 'doors' groups on one floor/zone
+080-Building,Painting - Building,77,2026-11-16,2027-02-12,4,152068.08,072-Building SS+0; 026-Building SS+22; 062-Building SS+7,"8,656.8 m2: one trade on one floor/zone, fit from 660 real groups in 3 schedules"
+088-Site,Landscape - Site,21,2026-12-02,2026-12-25,46,33222.2,087-Site,median span of 56 real 'landscape' groups on one floor/zone
+081-Building,Panel board - Building,20,2027-01-05,2027-01-27,0,30210.41,064-Building SS+64; 070-Building SS+0,median span of 1640 real 'panel_board' groups on one floor/zone
+078-Building,Joinery - Building,11,2027-01-06,2027-01-18,17,202124.97,075-Building SS+44; 045-Building SS+20,median span of 699 real 'joinery' groups on one floor/zone
+082-Building,Sanitary - Building,17,2027-01-27,2027-02-15,0,86862.78,070-Building SS+25; 075-Building SS+35; 081-Building SS+19,median span of 412 real 'sanitary' groups on one floor/zone
+084-Building,Light fixture - Building,19,2027-01-27,2027-02-17,0,57608.95,064-Building SS+70; 072-Building SS+30; 070-Building SS+47; 075-Building SS+37; 082-Building SS+0,median span of 1149 real 'light_fixture' groups on one floor/zone
+085-Building,Wiring device - Building,12,2027-02-01,2027-02-13,3,7819.08,064-Building; 066-Building,median span of 1148 real 'wiring_device' groups on one floor/zone
+090-Building,Testing - Building,9,2027-02-01,2027-02-10,6,4825.7,080-Building SS+0; 064-Building SS+33; 081-Building SS+4; 026-Building SS+0; 075-Building SS+7; 068-Building SS+10; 070-Building SS+0; 045-Building SS+0; 082-Building SS+0; 085-Building SS+0; 078-Building; 066-Building SS+0; 055-Building SS+0; 063-Building; 025-Building SS+0,median span of 1983 real 'testing' groups on one floor/zone

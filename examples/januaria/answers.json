@@ -1,0 +1,24 @@
+{
+ "project": "Januaria CEMEI draft",
+ "start": "2026-01-05",
+ "week": 6,
+ "currency": [
+  "BRL",
+  "R$"
+ ],
+ "locations": [
+  "Site",
+  "Building"
+ ],
+ "site": "Site",
+ "layout": "floors",
+ "waves": "",
+ "target_months": null,
+ "anchors": {
+  "steel_frame": null,
+  "roof": null,
+  "wiring": null
+ },
+ "site_early": [],
+ "zones": "1"
+}

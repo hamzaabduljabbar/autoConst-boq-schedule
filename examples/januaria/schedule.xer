@@ -1,0 +1,204 @@
+ERMHDR	23.12	2026-11-08	Project	ADMIN	AutoConst	dbxDatabaseNoName	Project Management	BRL
+%T	CURRTYPE
+%F	curr_id	decimal_digit_cnt	curr_symbol	decimal_symbol	digit_group_symbol	pos_curr_fmt_type	neg_curr_fmt_type	curr_type	curr_short_name	group_digit_cnt	base_exch_rate
+%R	1	2	R$	.	,	#1.1	(#1.1)	Brazilian Real	BRL	3	1
+%T	OBS
+%F	obs_id	parent_obs_id	guid	seq_num	obs_name	obs_descr
+%R	540			0	Enterprise	<html>  <head>      </head>  <body bgcolor=""#ffffff"">    Enterprise  </body></html>
+%T	PROJECT
+%F	proj_id	fy_start_month_num	rsrc_self_add_flag	allow_complete_flag	rsrc_multi_assign_flag	checkout_flag	project_flag	step_complete_flag	cost_qty_recalc_flag	batch_sum_flag	name_sep_char	def_complete_pct_type	proj_short_name	acct_id	orig_proj_id	source_proj_id	base_type_id	clndr_id	sum_base_proj_id	task_code_base	task_code_step	priority_num	wbs_max_sum_level	strgy_priority_num	last_checksum	critical_drtn_hr_cnt	def_cost_per_qty	last_recalc_date	plan_start_date	plan_end_date	scd_end_date	add_date	last_tasksum_date	fcst_start_date	def_duration_type	task_code_prefix	guid	def_qty_type	add_by_name	web_local_root_path	proj_url	def_rate_type	add_act_remain_flag	act_this_per_link_flag	def_task_type	act_pct_link_flag	critical_path_type	task_code_prefix_flag	def_rollup_dates_flag	use_project_baseline_flag	rem_target_link_flag	reset_planned_flag	allow_neg_act_flag	sum_assign_level	last_fin_dates_id	fintmpl_id	last_baseline_update_date	cr_external_key	apply_actuals_date	location_id	last_schedule_date	loaded_scope_level	export_flag	new_fin_dates_id	baselines_to_export	baseline_names_to_export	next_data_date	close_period_flag	sum_refresh_date	trsrcsum_loaded	sumtask_loaded
+%R	9001	1	Y	Y	Y	N	Y	N	N	Y	.	CP_Drtn	JANUARIA-CEMEI-DRAFT					9001		1000	10	10	2	500		0	0.0000	2026-01-05 00:00	2026-01-05 00:00		2027-02-17 17:00	2026-01-05 00:00			DT_FixedDUR2		BITBysh_SPiw9bAa7gVMpA	QT_Hour	AutoConst			COST_PER_QTY	N	Y	TT_Task	Y	CT_TotFloat	Y	Y	Y	Y	N	N	SL_Taskrsrc							2026-01-05 00:00	7	Y								
+%T	CALENDAR
+%F	clndr_id	default_flag	clndr_name	proj_id	base_clndr_id	last_chng_date	clndr_type	day_hr_cnt	week_hr_cnt	month_hr_cnt	year_hr_cnt	rsrc_private	clndr_data
+%R	9001	N	AutoConst 6-day week	9001		2026-11-08 00:00	CA_Project	8	48	206	2496	N	(0||CalendarData()((0||DaysOfWeek()((0||1()())(0||2()((0||0(s|08:00|f|16:00)())))(0||3()((0||0(s|08:00|f|16:00)())))(0||4()((0||0(s|08:00|f|16:00)())))(0||5()((0||0(s|08:00|f|16:00)())))(0||6()((0||0(s|08:00|f|16:00)())))(0||7()((0||0(s|08:00|f|16:00)())))))(0||VIEW(ShowTotal|N)())(0||Exceptions()())))
+%T	PROJWBS
+%F	wbs_id	proj_id	obs_id	seq_num	est_wt	proj_node_flag	sum_data_flag	status_code	wbs_short_name	wbs_name	phase_id	parent_wbs_id	ev_user_pct	ev_etc_user_value	orig_cost	indep_remain_total_cost	ann_dscnt_rate_pct	dscnt_period_type	indep_remain_work_qty	anticip_start_date	anticip_end_date	ev_compute_type	ev_etc_compute_type	guid	tmpl_guid	plan_open_state
+%R	90000	9001	540	0	1	Y	N	WS_Open	JANUARIA-CEMEI-DRAFT	Januaria CEMEI draft			6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	Cwu0ZAxISqq-42Y47niNog		
+%R	90001	9001	540	1	1	N	N	WS_Open	Site	Site		90000	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	y7bPREHSRQ-Ptw603KJh8A		
+%R	90002	9001	540	2	1	N	N	WS_Open	running	running		90001	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	K4JuLK66QH6Ti_CXkNwHHg		
+%R	90003	9001	540	3	1	N	N	WS_Open	Preliminaries	Preliminaries		90001	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	RIOo_NfnT6KVPuMzHZlu9A		
+%R	90004	9001	540	4	1	N	N	WS_Open	Building	Building		90000	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	FrknhiQaTxWkLo2AiMjaNw		
+%R	90005	9001	540	5	1	N	N	WS_Open	Structure	Structure		90004	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	FaFUsH7JRV-cTbrTctSYFQ		
+%R	90006	9001	540	6	1	N	N	WS_Open	MEP	MEP		90001	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	5M6PzynlQcymHSwoyxFB0Q		
+%R	90007	9001	540	7	1	N	N	WS_Open	MEP	MEP		90004	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	pH1mlSOyQPWGG9i1FImIqA		
+%R	90008	9001	540	8	1	N	N	WS_Open	Finishes	Finishes		90004	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	aDoKMKpnR1CHSHAPdLAP9w		
+%R	90009	9001	540	9	1	N	N	WS_Open	external	external		90001	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	W3eYjRUNQ8-Jyusf9Q2UIg		
+%R	90010	9001	540	10	1	N	N	WS_Open	Handover	Handover		90004	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	KRj6A3JERZWbxgy0ATb8mw		
+%T	TASK
+%F	task_id	proj_id	wbs_id	clndr_id	phys_complete_pct	rev_fdbk_flag	est_wt	lock_plan_flag	auto_compute_act_flag	complete_pct_type	task_type	duration_type	status_code	task_code	task_name	rsrc_id	total_float_hr_cnt	free_float_hr_cnt	remain_drtn_hr_cnt	act_work_qty	remain_work_qty	target_work_qty	target_drtn_hr_cnt	target_equip_qty	act_equip_qty	remain_equip_qty	cstr_date	act_start_date	act_end_date	late_start_date	late_end_date	expect_end_date	early_start_date	early_end_date	restart_date	reend_date	target_start_date	target_end_date	rem_late_start_date	rem_late_end_date	cstr_type	priority_type	suspend_date	resume_date	float_path	float_path_order	guid	tmpl_guid	cstr_date2	cstr_type2	driving_path_flag	act_this_per_work_qty	act_this_per_equip_qty	external_early_start_date	external_late_end_date	create_date	update_date	create_user	update_user	location_id	crt_path_num
+%R	800000	9001	90002	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	000-Site	Site running - Site		0		2808	0	0	0	2808	0	0	0							2026-01-05 08:00	2027-02-17 16:00	2026-01-05 08:00	2027-02-17 16:00	2026-01-05 08:00	2027-02-17 16:00				PT_Normal					OmTaOrmXQa2OdhTVHlojWg				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800001	9001	90003	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	001-Site	Mobilisation - Site		0		432	0	0	0	432	0	0	0							2026-01-05 08:00	2026-03-07 16:00	2026-01-05 08:00	2026-03-07 16:00	2026-01-05 08:00	2026-03-07 16:00				PT_Normal					5w0PnqZUQrCSVkjy7dkw7Q				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800002	9001	90005	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	010-Building	Excavation - Building		0		168	0	0	0	168	0	0	0							2026-03-09 08:00	2026-04-01 16:00	2026-03-09 08:00	2026-04-01 16:00	2026-03-09 08:00	2026-04-01 16:00				PT_Normal					oqg3w6z8RCGhaUGgJisrtw				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800003	9001	90006	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	026-Site	Drainage pipe - Site		1984		232	0	0	0	232	0	0	0							2026-03-09 08:00	2026-04-10 16:00	2026-03-09 08:00	2026-04-10 16:00	2026-03-09 08:00	2026-04-10 16:00				PT_Normal					2PzRGan8QdGNPZaiDJTyog				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800004	9001	90005	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	020-Building	Footing - Building		0		200	0	0	0	200	0	0	0							2026-04-02 08:00	2026-04-30 16:00	2026-04-02 08:00	2026-04-30 16:00	2026-04-02 08:00	2026-04-30 16:00				PT_Normal					GcGFG_2kSmOYARL8BZqX0Q				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800005	9001	90006	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	063-Site	Tank - Site		1984		160	0	0	0	160	0	0	0							2026-04-11 08:00	2026-05-04 16:00	2026-04-11 08:00	2026-05-04 16:00	2026-04-11 08:00	2026-05-04 16:00				PT_Normal					MxFr1vVcQUWH4eGKQ5xfmA				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800006	9001	90005	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	040-Building	Column - Building		640		256	0	0	0	256	0	0	0							2026-04-23 08:00	2026-05-29 16:00	2026-04-23 08:00	2026-05-29 16:00	2026-04-23 08:00	2026-05-29 16:00				PT_Normal					6yunsV2VRyqw9La52x2WIA				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800007	9001	90005	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	022-Building	Tie beam - Building		0		280	0	0	0	280	0	0	0							2026-05-01 08:00	2026-06-10 16:00	2026-05-01 08:00	2026-06-10 16:00	2026-05-01 08:00	2026-06-10 16:00				PT_Normal					1wlCrJ8IQ7SeD47fGNKvsg				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800008	9001	90005	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	025-Building	Waterproofing - Building		0		176	0	0	0	176	0	0	0							2026-06-11 08:00	2026-07-06 16:00	2026-06-11 08:00	2026-07-06 16:00	2026-06-11 08:00	2026-07-06 16:00				PT_Normal					hcVRkZLgQXOeur68u7U4yA				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800009	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	026-Building	Drainage pipe - Building		0		232	0	0	0	232	0	0	0							2026-06-11 08:00	2026-07-14 16:00	2026-06-11 08:00	2026-07-14 16:00	2026-06-11 08:00	2026-07-14 16:00				PT_Normal					Lio-PjTAQmih7lhUFg8eeQ				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800010	9001	90005	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	030-Building	Backfill - Building		0		208	0	0	0	208	0	0	0							2026-07-04 08:00	2026-08-03 16:00	2026-07-04 08:00	2026-08-03 16:00	2026-07-04 08:00	2026-08-03 16:00				PT_Normal					l-GhtTc6RdSDRp1MGGJ7Kg				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800011	9001	90005	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	035-Building	Sog - Building		0		192	0	0	0	192	0	0	0							2026-08-04 08:00	2026-08-31 16:00	2026-08-04 08:00	2026-08-31 16:00	2026-08-04 08:00	2026-08-31 16:00				PT_Normal					iV_fQ5zVRuiNsei9aS-D2w				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800012	9001	90005	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	045-Building	Slab - Building		40		184	0	0	0	184	0	0	0							2026-08-04 08:00	2026-08-29 16:00	2026-08-04 08:00	2026-08-29 16:00	2026-08-04 08:00	2026-08-29 16:00				PT_Normal					FvyOEdgBTTabLYZSx5UnYw				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800013	9001	90008	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	050-Building	Masonry - Building		136		176	0	0	0	176	0	0	0							2026-08-04 08:00	2026-08-28 16:00	2026-08-04 08:00	2026-08-28 16:00	2026-08-04 08:00	2026-08-28 16:00				PT_Normal					knOF7NoYRp-CCQyY7WXNzQ				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800014	9001	90005	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	046-Building	Steel frame - Building		128		224	0	0	0	224	0	0	0							2026-08-31 08:00	2026-10-01 16:00	2026-08-31 08:00	2026-10-01 16:00	2026-08-31 08:00	2026-10-01 16:00				PT_Normal					wcAwH718SxqXpF2eszjkWg				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800015	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	047-Building	Conduit - Building		0		120	0	0	0	120	0	0	0							2026-09-01 08:00	2026-09-17 16:00	2026-09-01 08:00	2026-09-17 16:00	2026-09-01 08:00	2026-09-17 16:00				PT_Normal					4T4ygOwdTQKcaZ76c0y1tg				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800016	9001	90008	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	060-Building	Plaster - Building		0		232	0	0	0	232	0	0	0							2026-09-18 08:00	2026-10-21 16:00	2026-09-18 08:00	2026-10-21 16:00	2026-09-18 08:00	2026-10-21 16:00				PT_Normal					fqgh2LkaR72WtV1XbmJKbA				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800017	9001	90008	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	052-Building	Roof - Building		912		40	0	0	0	40	0	0	0							2026-10-02 08:00	2026-10-07 16:00	2026-10-02 08:00	2026-10-07 16:00	2026-10-02 08:00	2026-10-07 16:00				PT_Normal					dlkN-UpOTDycyd1npXSYwA				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800018	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	055-Building	Water pipe - Building		136		240	0	0	0	240	0	0	0							2026-10-02 08:00	2026-11-05 16:00	2026-10-02 08:00	2026-11-05 16:00	2026-10-02 08:00	2026-11-05 16:00				PT_Normal					T8U21M8NS7qDKJN5sqL7mQ				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800019	9001	90008	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	062-Building	Screed - Building		280		120	0	0	0	120	0	0	0							2026-10-02 08:00	2026-10-19 16:00	2026-10-02 08:00	2026-10-19 16:00	2026-10-02 08:00	2026-10-19 16:00				PT_Normal					5Samqx9IQcia_q4nQ89fOw				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800020	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	067-Building	Data - Building		728		224	0	0	0	224	0	0	0							2026-10-02 08:00	2026-11-03 16:00	2026-10-02 08:00	2026-11-03 16:00	2026-10-02 08:00	2026-11-03 16:00				PT_Normal					7q6hf4ZiRhCEPH9tM_4esA				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800021	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	069-Building	Lightning - Building		912		40	0	0	0	40	0	0	0							2026-10-02 08:00	2026-10-07 16:00	2026-10-02 08:00	2026-10-07 16:00	2026-10-02 08:00	2026-10-07 16:00				PT_Normal					c6whBMcXSN-aGNCHhsPUOA				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800022	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	071-Building	Gas - Building		912		40	0	0	0	40	0	0	0							2026-10-02 08:00	2026-10-07 16:00	2026-10-02 08:00	2026-10-07 16:00	2026-10-02 08:00	2026-10-07 16:00				PT_Normal					ldEff6_oSMuqXgcmlbkC7g				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800023	9001	90009	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	086-Site	External paving - Site		368		176	0	0	0	176	0	0	0							2026-10-02 08:00	2026-10-27 16:00	2026-10-02 08:00	2026-10-27 16:00	2026-10-02 08:00	2026-10-27 16:00				PT_Normal					c4gqd5-zRT-yGRGLQ04mYQ				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800024	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	064-Building	Wiring - Building		0		640	0	0	0	640	0	0	0							2026-10-22 08:00	2027-01-22 16:00	2026-10-22 08:00	2027-01-22 16:00	2026-10-22 08:00	2027-01-22 16:00				PT_Normal					STRv2GjpS16R9_fFRm5uBg				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800025	9001	90008	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	065-Building	Windows - Building		24		168	0	0	0	168	0	0	0							2026-10-22 08:00	2026-11-14 16:00	2026-10-22 08:00	2026-11-14 16:00	2026-10-22 08:00	2026-11-14 16:00				PT_Normal					ZK-I6AuzTCKHcoAvMTShBw				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800026	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	068-Building	Fire - Building		272		200	0	0	0	200	0	0	0							2026-10-22 08:00	2026-11-19 16:00	2026-10-22 08:00	2026-11-19 16:00	2026-10-22 08:00	2026-11-19 16:00				PT_Normal					f_68q4SzSZmtz5r8YdQquw				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800027	9001	90008	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	070-Building	Tiling - Building		288		392	0	0	0	392	0	0	0							2026-10-22 08:00	2026-12-17 16:00	2026-10-22 08:00	2026-12-17 16:00	2026-10-22 08:00	2026-12-17 16:00				PT_Normal					FvuyOdQlRd6-iSuc3_RquQ				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800028	9001	90009	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	087-Site	Fence - Site		368		240	0	0	0	240	0	0	0							2026-10-28 08:00	2026-12-01 16:00	2026-10-28 08:00	2026-12-01 16:00	2026-10-28 08:00	2026-12-01 16:00				PT_Normal					ogk3OaSiSJyu5FXI3cPvcw				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800029	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	063-Building	Tank - Building		480		160	0	0	0	160	0	0	0							2026-11-06 08:00	2026-11-28 16:00	2026-11-06 08:00	2026-11-28 16:00	2026-11-06 08:00	2026-11-28 16:00				PT_Normal					omqtqx6-Qy-AK69Py24A2Q				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800030	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	066-Building	Hvac - Building		24		528	0	0	0	528	0	0	0							2026-11-16 08:00	2027-01-30 16:00	2026-11-16 08:00	2027-01-30 16:00	2026-11-16 08:00	2027-01-30 16:00				PT_Normal					WpwHetxwS3Og2qviSvFPxg				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800031	9001	90008	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	072-Building	Ceiling - Building		32		344	0	0	0	344	0	0	0							2026-11-16 08:00	2027-01-04 16:00	2026-11-16 08:00	2027-01-04 16:00	2026-11-16 08:00	2027-01-04 16:00				PT_Normal					pNf5k2QPTCWRSaQkwm4fSg				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800032	9001	90008	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	075-Building	Doors - Building		136		352	0	0	0	352	0	0	0							2026-11-16 08:00	2027-01-05 16:00	2026-11-16 08:00	2027-01-05 16:00	2026-11-16 08:00	2027-01-05 16:00				PT_Normal					z1DgpS9kSoylyP420VKCyw				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800033	9001	90008	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	080-Building	Painting - Building		32		616	0	0	0	616	0	0	0							2026-11-16 08:00	2027-02-12 16:00	2026-11-16 08:00	2027-02-12 16:00	2026-11-16 08:00	2027-02-12 16:00				PT_Normal					RSt8t_xPT92bOQWaNchAKw				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800034	9001	90009	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	088-Site	Landscape - Site		368		168	0	0	0	168	0	0	0							2026-12-02 08:00	2026-12-25 16:00	2026-12-02 08:00	2026-12-25 16:00	2026-12-02 08:00	2026-12-25 16:00				PT_Normal					fVxb55wiTWCLwK4JGIGPww				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800035	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	081-Building	Panel board - Building		0		160	0	0	0	160	0	0	0							2027-01-05 08:00	2027-01-27 16:00	2027-01-05 08:00	2027-01-27 16:00	2027-01-05 08:00	2027-01-27 16:00				PT_Normal					QTBJfy5YSkaQsxd5lrq0vw				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800036	9001	90008	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	078-Building	Joinery - Building		136		88	0	0	0	88	0	0	0							2027-01-06 08:00	2027-01-18 16:00	2027-01-06 08:00	2027-01-18 16:00	2027-01-06 08:00	2027-01-18 16:00				PT_Normal					wyxRfYkQT2ODhC4iWFdE9Q				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800037	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	082-Building	Sanitary - Building		0		136	0	0	0	136	0	0	0							2027-01-27 08:00	2027-02-15 16:00	2027-01-27 08:00	2027-02-15 16:00	2027-01-27 08:00	2027-02-15 16:00				PT_Normal					DtroTg76Ts-5IkkJ3X4omw				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800038	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	084-Building	Light fixture - Building		0		152	0	0	0	152	0	0	0							2027-01-27 08:00	2027-02-17 16:00	2027-01-27 08:00	2027-02-17 16:00	2027-01-27 08:00	2027-02-17 16:00				PT_Normal					-Iusj_1yTsmlEPXerEHdmQ				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800039	9001	90007	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	085-Building	Wiring device - Building		24		96	0	0	0	96	0	0	0							2027-02-01 08:00	2027-02-13 16:00	2027-02-01 08:00	2027-02-13 16:00	2027-02-01 08:00	2027-02-13 16:00				PT_Normal					PC-4ehFTTG69h3ZiMtCUSg				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%R	800040	9001	90010	9001	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	090-Building	Testing - Building		48		72	0	0	0	72	0	0	0							2027-02-01 08:00	2027-02-10 16:00	2027-02-01 08:00	2027-02-10 16:00	2027-02-01 08:00	2027-02-10 16:00				PT_Normal					ukAC3jbTS1G8nc27AC906Q				N	0	0			2026-01-05 00:00	2026-01-05 00:00	AutoConst	AutoConst		
+%T	PROJCOST
+%F	cost_item_id	acct_id	pobs_id	cost_type_id	proj_id	task_id	cost_name	po_number	vendor_name	act_cost	cost_per_qty	remain_cost	target_cost	cost_load_type	auto_compute_act_flag	target_qty	qty_name	cost_descr	contract_manager_import
+%R	700000				9001	800000	000-Site BOQ 1.6,1.7,1.8,1.9			0.00	437935.5500	437935.55	437935.55	CL_Uniform	N	1.000	nr	Site running - Site	
+%R	700001				9001	800001	001-Site BOQ 1.1,1.2,1.3,1.4,1.5			0.00	124.1304	63068.19	63068.19	CL_Uniform	N	508.080	m2	Mobilisation - Site	
+%R	700002				9001	800002	010-Building BOQ 2.1,2.3,2.4,2.5			0.00	2.9582	8794.41	8794.41	CL_Uniform	N	2972.900	m2	Excavation - Building	
+%R	700003				9001	800003	026-Site BOQ 13.1.1,13.1.2,13.1.3,13.1.4,13.1.5,13.1.6,13.1.7,13.1.8,13.1.9,13.1.10,13.1.11,13.1.12,			0.00	96.0706	35084.99	35084.99	CL_Uniform	N	365.200	m	Drainage pipe - Site	
+%R	700004				9001	800004	020-Building BOQ 3.1.1,3.1.2,3.2.1,3.2.2,3.2.3,3.2.4,3.2.5,3.2.6,3.3.1,3.3.2,3.3.3,3.3.4,3.3.5,3.3.6			0.00	71.0561	107512.86	107512.86	CL_Uniform	N	1513.070	kg	Footing - Building	
+%R	700005				9001	800005	063-Site BOQ 14.2.1,14.2.2,14.2.3			0.00	8820.3200	26460.96	26460.96	CL_Uniform	N	3.000	nr	Tank - Site	
+%R	700006				9001	800006	040-Building BOQ 4.1.1,4.1.2,4.1.3,4.1.4,4.1.5			0.00	30.9575	77027.22	77027.22	CL_Uniform	N	2488.160	kg	Column - Building	
+%R	700007				9001	800007	022-Building BOQ 4.2.1,4.2.2,4.2.3,4.2.4,4.2.5,4.2.6,4.2.7,4.2.8,4.2.9,4.2.10			0.00	36.2559	234963.81	234963.81	CL_Uniform	N	6480.700	kg	Tie beam - Building	
+%R	700008				9001	800008	025-Building BOQ 8.1			0.00	41.1700	44657.10	44657.10	CL_Uniform	N	1084.700	m2	Waterproofing - Building	
+%R	700009				9001	800009	026-Building BOQ 14.1.1,14.1.2,14.1.3,14.1.4,14.1.5,14.1.6,14.1.7,14.1.8,14.1.9,14.1.10,14.1.11,14.1			0.00	52.4302	52230.92	52230.92	CL_Uniform	N	996.200	m	Drainage pipe - Building	
+%R	700010				9001	800010	030-Building BOQ 2.2,2.6,2.7			0.00	63.3979	58096.59	58096.59	CL_Uniform	N	916.380	m3	Backfill - Building	
+%R	700011				9001	800011	035-Building BOQ 4.6.1.1,4.6.1.2,4.6.1.3,4.6.1.4			0.00	40.8920	114065.00	114065.00	CL_Uniform	N	2789.420	m2	Sog - Building	
+%R	700012				9001	800012	045-Building BOQ 4.4.1,4.4.2,4.4.3,4.4.4,4.4.5,4.4.6,4.4.7			0.00	21.6622	11262.19	11262.19	CL_Uniform	N	519.900	kg	Slab - Building	
+%R	700013				9001	800013	050-Building BOQ 4.3.1,4.3.2,4.3.3,4.3.4,4.3.5,4.3.6,5.1.1,5.2.1,5.2.2,5.2.3,5.2.4,5.2.5,5.2.6			0.00	75.3869	132380.90	132380.90	CL_Uniform	N	1756.020	m2	Masonry - Building	
+%R	700014				9001	800014	046-Building BOQ 4.5.1			0.00	13.5300	257151.18	257151.18	CL_Uniform	N	19006.000	kg	Steel frame - Building	
+%R	700015				9001	800015	047-Building BOQ 18.1.1,18.1.2,18.2.1,18.2.2,18.2.3,18.2.4,18.2.5,18.2.6,18.2.7,18.2.8,18.2.9,18.2.1			0.00	16.9268	83381.61	83381.61	CL_Uniform	N	4926.000	nr	Conduit - Building	
+%R	700016				9001	800016	060-Building BOQ 9.1.1,9.1.2,9.1.3,9.1.4,9.1.5			0.00	24.2213	221877.48	221877.48	CL_Uniform	N	9160.440	m2	Plaster - Building	
+%R	700017				9001	800017	052-Building BOQ 6.6.5,7.1,7.2,7.3,7.4,7.5,7.6			0.00	211.1865	311491.57	311491.57	CL_Uniform	N	1474.960	m2	Roof - Building	
+%R	700018				9001	800018	055-Building BOQ 12.1.1,12.1.2,12.1.3,12.1.4,12.1.5,12.1.6,12.1.7,12.1.8,12.1.9,12.1.10,12.1.11,12.1			0.00	66.7012	66567.81	66567.81	CL_Uniform	N	998.000	nr	Water pipe - Building	
+%R	700019				9001	800019	062-Building BOQ 8.2,8.3,8.4,8.5,8.6,10.1.1,10.1.5			0.00	33.7948	72555.64	72555.64	CL_Uniform	N	2146.950	m2	Screed - Building	
+%R	700020				9001	800020	067-Building BOQ 20.1.1,20.1.2,20.1.3,20.1.4,20.1.5,20.1.6,20.1.7,20.1.8,20.1.9,20.2.1,20.2.2,20.2.3			0.00	26.9284	55499.34	55499.34	CL_Uniform	N	2061.000	nr	Data - Building	
+%R	700021				9001	800021	069-Building BOQ 22.1,22.2,22.3,22.4,22.5,22.6,22.7			0.00	65.8651	28322.01	28322.01	CL_Uniform	N	430.000	m	Lightning - Building	
+%R	700022				9001	800022	071-Building BOQ 16.1,16.2,16.3,16.4,16.5,16.6,16.7,16.8,16.9,16.10,16.11,16.12			0.00	79.5598	4216.67	4216.67	CL_Uniform	N	53.000	m	Gas - Building	
+%R	700023				9001	800023	086-Site BOQ 4.6.2.1,4.6.2.2,4.6.2.3,4.6.2.4,10.2.1,10.2.2,10.2.3,10.2.4,10.2.5,10.2.6,10.2.8,11.3.1			0.00	53.1508	84574.01	84574.01	CL_Uniform	N	1591.210	m2	External paving - Site	
+%R	700024				9001	800024	064-Building BOQ 18.4.1,18.4.2,18.4.3,18.4.4,18.4.5,18.4.6,18.4.7,18.4.8,18.4.9,18.4.10,18.4.11,18.4			0.00	14.3552	163835.57	163835.57	CL_Uniform	N	11413.000	m	Wiring - Building	
+%R	700025				9001	800025	065-Building BOQ 6.4.1,6.4.2,6.4.3,6.4.4,6.4.5,6.4.6,6.4.7,6.4.8,6.4.9,6.4.10,6.4.11,6.4.12,6.4.13,6			0.00	601.3709	141821.30	141821.30	CL_Uniform	N	235.830	m2	Windows - Building	
+%R	700026				9001	800026	068-Building BOQ 17.1.1,17.1.2,17.2.1,17.2.2,17.3.1,17.3.2,17.3.3,17.3.4,17.3.5,17.3.6,17.3.7,17.3.8			0.00	214.5791	57292.61	57292.61	CL_Uniform	N	267.000	nr	Fire - Building	
+%R	700027				9001	800027	070-Building BOQ 9.1.6,9.1.7,9.1.8,9.1.9,9.1.10,10.1.2,10.1.3,10.1.4,10.1.6,10.1.7,10.1.8,10.1.9,10.			0.00	104.5503	232876.30	232876.30	CL_Uniform	N	2227.410	m2	Tiling - Building	
+%R	700028				9001	800028	087-Site BOQ 6.6.6,6.6.7,6.6.8,6.6.9,6.6.10,24.1.1,24.1.2,24.1.3,24.2.1,24.2.2,24.2.3,24.2.4,24.2.5,			0.00	64.7323	191357.85	191357.85	CL_Uniform	N	2956.140	m2	Fence - Site	
+%R	700029				9001	800029	063-Building BOQ 12.3.1,12.4.1,12.4.2,12.4.3,12.4.4			0.00	2031.9404	48766.57	48766.57	CL_Uniform	N	24.000	nr	Tank - Building	
+%R	700030				9001	800030	066-Building BOQ 19.1.1,19.1.2,19.1.3,19.1.4,19.1.5,19.2.1,19.2.2,19.2.3,19.2.4,21.1,21.2,21.3			0.00	55.1126	33139.23	33139.23	CL_Uniform	N	601.300	m	Hvac - Building	
+%R	700031				9001	800031	072-Building BOQ 9.1.13,9.1.14			0.00	116.7985	141161.49	141161.49	CL_Uniform	N	1208.590	m2	Ceiling - Building	
+%R	700032				9001	800032	075-Building BOQ 6.1.1,6.1.2,6.1.3,6.1.4,6.1.5,6.1.6,6.2.1,6.2.2,6.2.3,6.2.4,6.3.1,6.3.2,6.3.3,6.3.4			0.00	387.8645	164124.88	164124.88	CL_Uniform	N	423.150	m2	Doors - Building	
+%R	700033				9001	800033	080-Building BOQ 11.1.1,11.1.2,11.1.3,11.1.4,11.1.5,11.1.6,11.1.7,11.1.8,11.2.1,11.2.2,11.5.2			0.00	17.5663	152068.08	152068.08	CL_Uniform	N	8656.790	m2	Painting - Building	
+%R	700034				9001	800034	088-Site BOQ 10.2.7,23.1,23.10,23.11,23.12,23.13			0.00	45.4974	33222.20	33222.20	CL_Uniform	N	730.200	m2	Landscape - Site	
+%R	700035				9001	800035	081-Building BOQ 18.7.1,18.7.2,18.7.3,18.7.4,18.7.5,18.7.6,18.7.7,18.7.8,18.7.9,18.7.10,18.7.11,18.7			0.00	187.6423	30210.41	30210.41	CL_Uniform	N	161.000	nr	Panel board - Building	
+%R	700036				9001	800036	078-Building BOQ 5.3.1,5.3.2,5.3.3,6.6.4,6.6.13,9.1.11,9.1.12,23.2,23.3,23.4,23.5,23.6,23.7,23.8,23.			0.00	447.9124	202124.97	202124.97	CL_Uniform	N	451.260	m	Joinery - Building	
+%R	700037				9001	800037	082-Building BOQ 15.1,15.2,15.3,15.4,15.5,15.6,15.7,15.8,15.9,15.10,15.11,15.12,15.13,15.14,15.15,15			0.00	162.0574	86862.78	86862.78	CL_Uniform	N	536.000	nr	Sanitary - Building	
+%R	700038				9001	800038	084-Building BOQ 18.11.1,18.11.2,18.11.3,18.11.4,18.11.5,18.11.6,18.11.7,18.11.8			0.00	293.9232	57608.95	57608.95	CL_Uniform	N	196.000	nr	Light fixture - Building	
+%R	700039				9001	800039	085-Building BOQ 18.6.1,18.6.2,18.6.3,18.6.4,18.6.5,18.6.6,18.6.7,18.6.8,18.6.9,18.6.10,18.6.11,18.6			0.00	18.3978	7819.08	7819.08	CL_Uniform	N	425.000	nr	Wiring device - Building	
+%R	700040				9001	800040	090-Building BOQ 25.1,25.2			0.00	3.1094	4825.70	4825.70	CL_Uniform	N	1551.990	m2	Testing - Building	
+%T	TASKPRED
+%F	task_pred_id	task_id	pred_task_id	proj_id	pred_proj_id	pred_type	lag_hr_cnt	comments	float_path	aref	arls
+%R	600000	800024	800015	9001	9001	PR_SS	112				
+%R	600001	800031	800024	9001	9001	PR_SS	40				
+%R	600002	800031	800030	9001	9001	PR_SS	0				
+%R	600003	800031	800018	9001	9001	PR_SS	56				
+%R	600004	800040	800033	9001	9001	PR_SS	0				
+%R	600005	800024	800016	9001	9001	PR_FS	0				
+%R	600006	800033	800031	9001	9001	PR_SS	0				
+%R	600007	800032	800027	9001	9001	PR_SS	0				
+%R	600008	800016	800013	9001	9001	PR_FS	0				
+%R	600009	800013	800012	9001	9001	PR_SS	0				
+%R	600010	800024	800013	9001	9001	PR_SS	112				
+%R	600011	800040	800024	9001	9001	PR_SS	264				
+%R	600012	800016	800015	9001	9001	PR_FS	0				
+%R	600013	800040	800035	9001	9001	PR_SS	32				
+%R	600014	800035	800024	9001	9001	PR_SS	512				
+%R	600015	800038	800024	9001	9001	PR_SS	560				
+%R	600016	800031	800009	9001	9001	PR_SS	0				
+%R	600017	800039	800024	9001	9001	PR_FS	0				
+%R	600018	800038	800031	9001	9001	PR_SS	240				
+%R	600019	800040	800009	9001	9001	PR_SS	0				
+%R	600020	800032	800031	9001	9001	PR_SS	0				
+%R	600021	800040	800032	9001	9001	PR_SS	56				
+%R	600022	800040	800026	9001	9001	PR_SS	80				
+%R	600023	800040	800027	9001	9001	PR_SS	0				
+%R	600024	800037	800027	9001	9001	PR_SS	200				
+%R	600025	800027	800016	9001	9001	PR_FS	0				
+%R	600026	800040	800012	9001	9001	PR_SS	0				
+%R	600027	800006	800004	9001	9001	PR_SS	144				
+%R	600028	800039	800030	9001	9001	PR_FS	0				
+%R	600029	800040	800037	9001	9001	PR_SS	0				
+%R	600030	800024	800018	9001	9001	PR_SS	0				
+%R	600031	800024	800012	9001	9001	PR_SS	128				
+%R	600032	800037	800032	9001	9001	PR_SS	280				
+%R	600033	800040	800039	9001	9001	PR_SS	0				
+%R	600034	800004	800002	9001	9001	PR_FS	0				
+%R	600035	800025	800016	9001	9001	PR_FS	0				
+%R	600036	800032	800012	9001	9001	PR_SS	0				
+%R	600037	800016	800009	9001	9001	PR_SS	8				
+%R	600038	800038	800027	9001	9001	PR_SS	376				
+%R	600039	800027	800019	9001	9001	PR_SS	88				
+%R	600040	800040	800036	9001	9001	PR_FS	0				
+%R	600041	800040	800030	9001	9001	PR_SS	0				
+%R	600042	800035	800027	9001	9001	PR_SS	0				
+%R	600043	800037	800035	9001	9001	PR_SS	152				
+%R	600044	800040	800018	9001	9001	PR_SS	0				
+%R	600045	800036	800032	9001	9001	PR_SS	352				
+%R	600046	800026	800016	9001	9001	PR_FS	0				
+%R	600047	800011	800007	9001	9001	PR_SS	272				
+%R	600048	800031	800015	9001	9001	PR_SS	56				
+%R	600049	800009	800008	9001	9001	PR_SS	0				
+%R	600050	800011	800010	9001	9001	PR_FS	0				
+%R	600051	800013	800006	9001	9001	PR_SS	192				
+%R	600052	800038	800032	9001	9001	PR_SS	296				
+%R	600053	800038	800037	9001	9001	PR_SS	0				
+%R	600054	800012	800010	9001	9001	PR_FS	0				
+%R	600055	800015	800011	9001	9001	PR_FS	0				
+%R	600056	800033	800009	9001	9001	PR_SS	176				
+%R	600057	800033	800019	9001	9001	PR_SS	56				
+%R	600058	800030	800014	9001	9001	PR_SS	72				
+%R	600059	800010	800009	9001	9001	PR_SS	160				
+%R	600060	800016	800014	9001	9001	PR_SS	0				
+%R	600061	800012	800007	9001	9001	PR_SS	0				
+%R	600062	800029	800018	9001	9001	PR_FS	0				
+%R	600063	800036	800012	9001	9001	PR_SS	160				
+%R	600064	800032	800018	9001	9001	PR_SS	0				
+%R	600065	800024	800002	9001	9001	PR_SS	40				
+%R	600066	800010	800008	9001	9001	PR_SS	0				
+%R	600067	800015	800006	9001	9001	PR_FS	0				
+%R	600068	800040	800029	9001	9001	PR_FS	0				
+%R	600069	800029	800004	9001	9001	PR_SS	128				
+%R	600070	800015	800012	9001	9001	PR_SS	152				
+%R	600071	800007	800004	9001	9001	PR_FS	0				
+%R	600072	800040	800008	9001	9001	PR_SS	0				
+%R	600073	800030	800025	9001	9001	PR_FS	0				
+%R	600074	800032	800026	9001	9001	PR_SS	32				
+%R	600075	800008	800007	9001	9001	PR_FS	0				
+%R	600076	800014	800012	9001	9001	PR_FS	0				
+%R	600077	800017	800014	9001	9001	PR_FS	0				
+%R	600078	800018	800014	9001	9001	PR_FS	0				
+%R	600079	800020	800014	9001	9001	PR_FS	0				
+%R	600080	800021	800014	9001	9001	PR_FS	0				
+%R	600081	800022	800014	9001	9001	PR_FS	0				
+%R	600082	800019	800014	9001	9001	PR_FS	0				
+%R	600083	800002	800001	9001	9001	PR_FS	0				
+%R	600084	800003	800001	9001	9001	PR_FS	0				
+%R	600085	800023	800014	9001	9001	PR_FS	0				
+%R	600086	800005	800003	9001	9001	PR_FS	0				
+%R	600087	800028	800023	9001	9001	PR_FS	0				
+%R	600088	800034	800028	9001	9001	PR_FS	0				
+%E

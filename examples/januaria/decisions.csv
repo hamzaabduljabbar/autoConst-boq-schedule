@@ -1,0 +1,85 @@
+key,type,locations,reason
+chapter=SERVICOS PRELIMINARES,mobilisation,Site,"site set-up: sign board, hoarding (tapume), temporary power/water, setting out"
+1.6,site_running,Site,administracao local = site management for the whole job (LOE)
+1.7,site_running,Site,container hire priced per month (MES) = runs the whole job
+1.8,site_running,Site,container hire priced per month (MES) = runs the whole job
+1.9,site_running,Site,container hire priced per month (MES) = runs the whole job
+chapter=MOVIMENTO DE TERRA PARA FUNDACOES,excavation,Building,"site clearance and foundation excavation (escavacao, preparo de fundo de vala)"
+2.2,backfill,Building,aterro = fill
+2.6,backfill,Building,reaterro = backfill of trenches
+2.7,backfill,Building,aterro = fill
+chapter=FUNDACOES,footing,Building,"RC foundations: tubuloes (bored piers), sapatas, blocos; blinding, form, rebar and pour folded into one activity"
+chapter=SUPERESTRUTURA > CONCRETO ARMADO - PILARES,column,Building,"RC columns (pilares): form, rebar, pour"
+chapter=SUPERESTRUTURA > CONCRETO ARMADO - VIGAS INCLUINDO BALDRAME,tie_beam,Building,"VIGAS INCLUINDO BALDRAME: single-storey building, mostly ground beams; any top-of-wall beams are in here too - planner may split"
+chapter=SUPERESTRUTURA > CONCRETO ARMADO PARA VERGAS,masonry,Building,precast lintels (vergas/contravergas) are set during blockwork
+chapter=SUPERESTRUTURA > CONCRETO ARMADO - LAJE,slab,Building,"RC slab (laje macica): form, rebar, pour"
+chapter=SUPERESTRUTURA > ESTRUTURA METALICA,steel_frame,Building,"steel roof trusses (tesoura Fink), kg; erected before roof sheeting"
+chapter=SUPERESTRUTURA > PISO DE CONCRETO > PAVIMENTACAO INTERNA,sog,Building,"internal concrete ground slab 8 cm: compaction, granular bed, membrane, pour"
+chapter=SUPERESTRUTURA > PISO DE CONCRETO > PAVIMENTACAO EXTERNA,external_paving,Site,external concrete footpath (calcada) 7 cm
+chapter=SISTEMA DE VEDACAO VERTICAL,masonry,Building,"ceramic block walls, cobogo, wedging (encunhamento)"
+chapter=SISTEMA DE VEDACAO VERTICAL > DIVISORIAS,joinery,Building,"granite toilet cubicles, glass shower boxes and partitions: fit-out after tiling"
+chapter=ESQUADRIAS,doors,Building,"doors (wood, aluminium, glass) with ironmongery"
+chapter=ESQUADRIAS > JANELAS EM ALUMINIO,windows,Building,"aluminium windows JA-1..JA-16, mosquito screens"
+6.6.3,windows,Building,"perforated metal facade panels, fixed with the facade openings; no cladding type in the list"
+6.6.4,joinery,Building,perforated metal guard rails: metalwork fit-out
+6.6.5,roof,Building,parapet (platibanda) closure in perforated sheet: goes with the roof edge
+6.6.6,fence,Site,galvanised mesh fence (cerca/gradil)
+6.6.7,fence,Site,mesh gate in the site fence
+6.6.8,fence,Site,mesh gate in the site fence
+6.6.9,fence,Site,mesh gate in the site fence
+6.6.10,fence,Site,mesh gate in the site fence
+6.6.11,windows,Building,aluminium ventilation louvre
+6.6.12,windows,Building,aluminium ventilation louvre
+6.6.13,joinery,Building,guard rail and small gate in perforated sheet
+chapter=SISTEMAS DE COBERTURA,roof,Building,"insulated metal roof sheeting, gutters, ridge, flashings"
+chapter=IMPERMEABILIZACAO,waterproofing,Building,waterproofing of ground beams (baldrame) before backfill
+8.2,screed,Building,"slab waterproofing, done with the wet-area floor build-up; waterproofing type is substructure only"
+8.3,screed,Building,wet-area floor waterproofing before tiling
+8.4,screed,Building,wet-area wall waterproofing before tiling
+8.5,screed,Building,contrapiso = screed
+8.6,screed,Building,protective screed over waterproofing
+chapter=REVESTIMENTOS INTERNO E EXTERNO,plaster,Building,"chapisco + emboco = render/plaster, internal and external"
+9.1.6,tiling,Building,ceramic wall tiles
+9.1.7,tiling,Building,ceramic wall tiles
+9.1.8,tiling,Building,ceramic wall tiles
+9.1.9,tiling,Building,ceramic wall tiles
+9.1.10,tiling,Building,ceramic wall tiles
+9.1.11,joinery,Building,timber chair rail (roda meio)
+9.1.12,joinery,Building,rubber corner guards
+9.1.13,ceiling,Building,drywall ceiling (forro)
+9.1.14,ceiling,Building,mineral fibre ceiling tiles (forro)
+chapter=SISTEMAS DE PISOS > PAVIMENTACAO INTERNA,tiling,Building,"floor finishes: granilite, ceramic, vinyl, skirting, granite thresholds"
+10.1.1,screed,Building,contrapiso = screed under floor finishes
+10.1.5,screed,Building,levelling slurry on the screed
+chapter=SISTEMAS DE PISOS > PAVIMENTACAO EXTERNA,external_paving,Site,"external paving: cement floor, interlocking blocks, tactile paving, drainage sand bed"
+10.2.7,landscape,Site,grass planting (grama em placas)
+chapter=PINTURAS E ACABAMENTOS,painting,Building,"wall and ceiling filler + paint, epoxy, painting of steel structure"
+chapter=PINTURAS E ACABAMENTOS > PISO - ESTACIONAMENTO,external_paving,Site,car park floor marking paint (outside)
+chapter=PINTURAS E ACABAMENTOS > PISO PLAYGROUND,external_paving,Site,playground floor marking paint (outside)
+chapter=INSTALACAO HIDRAULICA,water_pipe,Building,"cold water pipes, fittings and valves (PVC soldavel, registros)"
+chapter=INSTALACAO HIDRAULICA > RESERVATORIO,tank,Building,"10,000 L water tank"
+chapter=INSTALACAO HIDRAULICA > SISTEMA DE REUSO,tank,Building,rainwater reuse cistern and filter
+chapter=DRENAGEM DE AGUAS PLUVIAIS,drainage_pipe,Site,"stormwater network, inspection boxes; downpipes 13.1.1/13.1.2/13.1.5 go up after the roof - planner may split"
+chapter=INSTALACAO SANITARIA,drainage_pipe,Building,"sanitary waste and vent pipes (esgoto predial, ventilacao)"
+chapter=INSTALACAO SANITARIA > UNIDADE DE TRATAMENTO,tank,Site,sewage treatment unit outside the building
+chapter=LOUCAS,sanitary,Building,"WCs, basins, taps, grab bars, dispensers, mirrors, showers"
+chapter=INSTALACAO DE GAS,gas,Building,"LPG pipework, valves, regulator"
+chapter=SISTEMA DE PROTECAO CONTRA INCENDIO,fire,Building,"extinguishers, hydrants, fire pump, fire pipework, signage"
+chapter=INSTALACAO ELETRICA,conduit,Building,"electrical containment: conduit (eletrodutos), cable trays (eletrocalhas), boxes, supports, fixings"
+chapter=INSTALACAO ELETRICA - 110V > CABOS,wiring,Building,"copper cables, incl. 95-300 mm2 feeders"
+chapter=INSTALACAO ELETRICA - 110V > DISPOSITIVOS ELETRICOS,wiring_device,Building,switches and sockets
+chapter=INSTALACAO ELETRICA - 110V > DISPOSITIVOS DE PROTECAO,panel_board,Building,"breakers, RCDs, surge protection: fitted in the boards"
+chapter=INSTALACAO ELETRICA - 110V > QUADROS,panel_board,Building,distribution boards and meter board
+chapter=INSTALACAO ELETRICA - 110V > ILUMINACAO,light_fixture,Building,"luminaires, floodlights"
+chapter=INSTALACOES DE CLIMATIZACAO,hvac,Building,"split AC refrigerant pipes, power cables and condensate drains"
+chapter=INSTALACOES DE CABEAMENTO ESTRUTURADO,data,Building,"structured cabling: cat6 cable, RJ45, rack, patch panels, containment"
+chapter=SISTEMA DE EXAUSTAO MECANICA,hvac,Building,"kitchen hood and extract fans"
+chapter=SISTEMA DE PROTECAO CONTRA DESCARGAS ATMOSFERICAS,lightning,Building,"lightning protection (SPDA): earth rods, buried copper, connectors"
+chapter=SERVICOS COMPLEMENTARES,joinery,Building,"granite worktops, shelves and sills, MDF lockers, brackets, grab bars"
+23.1,landscape,Site,flagpoles outside: external furniture
+23.10,landscape,Site,concrete bench outside: external furniture
+23.11,landscape,Site,volleyball posts: external sports equipment
+23.12,landscape,Site,basketball board: external sports equipment
+23.13,landscape,Site,futsal goals: external sports equipment
+chapter=FECHAMENTO - MURO,fence,Site,"boundary wall built as one job: its own footings, columns, beams, blockwork, render, paint"
+chapter=SERVICOS FINAIS,testing,Building,final cleaning and handover plaque

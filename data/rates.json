@@ -1,0 +1,3636 @@
+{
+ "crew_step": {
+  "slab": 0.09,
+  "landscape": 0.94,
+  "fire": 0.03,
+  "hvac": 0.03,
+  "water_pipe": 0.0,
+  "external_paving": 0.17,
+  "light_fixture": 0.07,
+  "wiring_device": 0.07,
+  "panel_board": 0.02,
+  "wiring": 0.01,
+  "conduit": 0.0,
+  "drainage_pipe": 0.05,
+  "sanitary": 0.17,
+  "joinery": 0.13,
+  "tank": 0.3,
+  "footing": 0.17,
+  "doors": 0.01,
+  "waterproofing": 0.17,
+  "column": 0.29,
+  "masonry": 0.0,
+  "sog": 0.29,
+  "testing": 0.03,
+  "windows": 0.3,
+  "formwork": 0.57,
+  "rebar": 0.3,
+  "blinding": 0.5,
+  "plaster": 0.04,
+  "painting": 0.03,
+  "tiling": 0.04,
+  "ceiling": 0.02,
+  "excavation": 0.09,
+  "backfill": 0.21,
+  "water_heater": 0.09,
+  "tie_beam": 0.17,
+  "steel_frame": 0.35,
+  "screed": 0.33,
+  "mobilisation": 0.0,
+  "data": 0.16,
+  "fence": 0.02
+ },
+ "group_fits": {
+  "footing": {
+   "m3": {
+    "a": 13.9569,
+    "b": 0.101,
+    "n": 198,
+    "files": 9
+   },
+   "t": {
+    "a": 11.5623,
+    "b": 0.213,
+    "n": 66,
+    "files": 8
+   },
+   "m2": {
+    "a": 12.5321,
+    "b": 0.134,
+    "n": 119,
+    "files": 4
+   },
+   "kg": {
+    "a": 6.577,
+    "b": 0.183,
+    "n": 72,
+    "files": 3
+   }
+  },
+  "sog": {
+   "m3": {
+    "a": 12.354,
+    "b": 0.089,
+    "n": 92,
+    "files": 6
+   },
+   "m2": {
+    "a": 23.9211,
+    "b": 0,
+    "n": 78,
+    "files": 5
+   }
+  },
+  "column": {
+   "m3": {
+    "a": 5.9423,
+    "b": 0.259,
+    "n": 309,
+    "files": 7
+   },
+   "m2": {
+    "a": 14.5858,
+    "b": 0,
+    "n": 221,
+    "files": 5
+   },
+   "t": {
+    "a": 3.4136,
+    "b": 0.43,
+    "n": 161,
+    "files": 3
+   },
+   "kg": {
+    "a": 9.7041,
+    "b": 0.151,
+    "n": 94,
+    "files": 3
+   }
+  },
+  "backfill": {
+   "m3": {
+    "a": 16.441,
+    "b": 0.069,
+    "n": 171,
+    "files": 4
+   }
+  },
+  "slab": {
+   "m3": {
+    "a": 14.9113,
+    "b": 0.132,
+    "n": 366,
+    "files": 8
+   },
+   "m2": {
+    "a": 22.1466,
+    "b": 0.048,
+    "n": 470,
+    "files": 9
+   },
+   "t": {
+    "a": 12.9235,
+    "b": 0.186,
+    "n": 210,
+    "files": 5
+   },
+   "m": {
+    "a": 23.671,
+    "b": 0,
+    "n": 27,
+    "files": 3
+   },
+   "kg": {
+    "a": 13.0991,
+    "b": 0.088,
+    "n": 74,
+    "files": 3
+   }
+  },
+  "rebar": {
+   "t": {
+    "a": 9.9417,
+    "b": 0.327,
+    "n": 54,
+    "files": 3
+   }
+  },
+  "masonry": {
+   "m2": {
+    "a": 4.7844,
+    "b": 0.207,
+    "n": 616,
+    "files": 7
+   }
+  },
+  "painting": {
+   "m2": {
+    "a": 20.1918,
+    "b": 0.147,
+    "n": 660,
+    "files": 3
+   }
+  },
+  "plaster": {
+   "m2": {
+    "a": 28.7683,
+    "b": 0,
+    "n": 549,
+    "files": 3
+   }
+  },
+  "tiling": {
+   "m2": {
+    "a": 13.7935,
+    "b": 0.165,
+    "n": 605,
+    "files": 7
+   }
+  },
+  "waterproofing": {
+   "m2": {
+    "a": 4.3493,
+    "b": 0.234,
+    "n": 229,
+    "files": 8
+   }
+  },
+  "blinding": {
+   "m3": {
+    "a": 3.3291,
+    "b": 0.452,
+    "n": 48,
+    "files": 3
+   }
+  },
+  "tie_beam": {
+   "m3": {
+    "a": 19.5257,
+    "b": 0.126,
+    "n": 67,
+    "files": 3
+   }
+  },
+  "steel_frame": {
+   "t": {
+    "a": 10.8008,
+    "b": 0.139,
+    "n": 51,
+    "files": 4
+   }
+  },
+  "excavation": {
+   "m3": {
+    "a": 18.5644,
+    "b": 0.027,
+    "n": 270,
+    "files": 3
+   }
+  },
+  "panel_board": {
+   "m2": {
+    "a": 6.9037,
+    "b": 0.308,
+    "n": 28,
+    "files": 5
+   }
+  },
+  "drainage_pipe": {
+   "m3": {
+    "a": 48.3556,
+    "b": 0,
+    "n": 16,
+    "files": 3
+   }
+  },
+  "wiring": {
+   "m": {
+    "a": 4.0434,
+    "b": 0.319,
+    "n": 85,
+    "files": 3
+   }
+  },
+  "hvac": {
+   "m": {
+    "a": 11.0428,
+    "b": 0.28,
+    "n": 84,
+    "files": 3
+   }
+  }
+ },
+ "group_days": {
+  "slab": {
+   "median": 22.0,
+   "n": 2044
+  },
+  "landscape": {
+   "median": 24.0,
+   "n": 56
+  },
+  "fire": {
+   "median": 29,
+   "n": 1839
+  },
+  "hvac": {
+   "median": 39.0,
+   "n": 1504
+  },
+  "water_pipe": {
+   "median": 35.0,
+   "n": 4290
+  },
+  "external_paving": {
+   "median": 25.5,
+   "n": 184
+  },
+  "light_fixture": {
+   "median": 22,
+   "n": 1149
+  },
+  "wiring": {
+   "median": 46,
+   "n": 2699
+  },
+  "wiring_device": {
+   "median": 14.0,
+   "n": 1148
+  },
+  "panel_board": {
+   "median": 23.0,
+   "n": 1640
+  },
+  "conduit": {
+   "median": 17,
+   "n": 1345
+  },
+  "drainage_pipe": {
+   "median": 34.0,
+   "n": 1560
+  },
+  "sanitary": {
+   "median": 20.0,
+   "n": 412
+  },
+  "joinery": {
+   "median": 13,
+   "n": 699
+  },
+  "tank": {
+   "median": 23.5,
+   "n": 102
+  },
+  "footing": {
+   "median": 17,
+   "n": 757
+  },
+  "doors": {
+   "median": 51.0,
+   "n": 1478
+  },
+  "waterproofing": {
+   "median": 15,
+   "n": 953
+  },
+  "column": {
+   "median": 15.0,
+   "n": 940
+  },
+  "masonry": {
+   "median": 23.0,
+   "n": 2324
+  },
+  "sog": {
+   "median": 14,
+   "n": 409
+  },
+  "testing": {
+   "median": 11,
+   "n": 1983
+  },
+  "windows": {
+   "median": 24,
+   "n": 181
+  },
+  "formwork": {
+   "median": 7,
+   "n": 249
+  },
+  "rebar": {
+   "median": 21,
+   "n": 253
+  },
+  "blinding": {
+   "median": 8.0,
+   "n": 258
+  },
+  "plaster": {
+   "median": 24.0,
+   "n": 1066
+  },
+  "painting": {
+   "median": 29,
+   "n": 1377
+  },
+  "tiling": {
+   "median": 29,
+   "n": 1141
+  },
+  "ceiling": {
+   "median": 50,
+   "n": 1515
+  },
+  "excavation": {
+   "median": 14,
+   "n": 567
+  },
+  "backfill": {
+   "median": 17.0,
+   "n": 390
+  },
+  "steel_frame": {
+   "median": 33,
+   "n": 203
+  },
+  "mobilisation": {
+   "median": 63.0,
+   "n": 54
+  },
+  "fence": {
+   "median": 35,
+   "n": 195
+  },
+  "water_heater": {
+   "median": 45,
+   "n": 201
+  },
+  "tie_beam": {
+   "median": 29,
+   "n": 99
+  },
+  "screed": {
+   "median": 17.0,
+   "n": 142
+  },
+  "data": {
+   "median": 33.0,
+   "n": 28
+  }
+ },
+ "overlap": {
+  "wiring>light_fixture": 0.88,
+  "wiring_device>fire": 0.0,
+  "panel_board>fire": 0.0,
+  "panel_board>light_fixture": 1.2,
+  "wiring_device>panel_board": 0.0,
+  "light_fixture>fire": 0.0,
+  "wiring>panel_board": 0.8,
+  "conduit>panel_board": 1.29,
+  "water_pipe>drainage_pipe": 0.0,
+  "water_pipe>tank": 1.5,
+  "footing>column": 0.71,
+  "slab>footing": 0.0,
+  "footing>masonry": 1.37,
+  "column>masonry": 0.76,
+  "water_pipe>wiring": 0.0,
+  "wiring>wiring_device": 1.37,
+  "panel_board>testing": 0.21,
+  "wiring_device>testing": 0.0,
+  "wiring>testing": 0.41,
+  "conduit>testing": 1.44,
+  "conduit>wiring": 0.93,
+  "blinding>waterproofing": 1.0,
+  "blinding>footing": 1.0,
+  "waterproofing>footing": 0.0,
+  "blinding>formwork": 0.08,
+  "waterproofing>formwork": 1.0,
+  "rebar>formwork": 0.06,
+  "footing>rebar": 0.93,
+  "plaster>painting": 1.0,
+  "masonry>plaster": 1.43,
+  "masonry>doors": 1.04,
+  "masonry>painting": 1.5,
+  "slab>masonry": 0.0,
+  "tiling>doors": 0.0,
+  "ceiling>painting": 0.0,
+  "waterproofing>tiling": 1.0,
+  "masonry>waterproofing": 1.5,
+  "plaster>ceiling": 1.13,
+  "slab>doors": 0.0,
+  "ceiling>doors": 0.0,
+  "painting>waterproofing": 0.0,
+  "plaster>slab": 1.5,
+  "plaster>tiling": 1.0,
+  "tiling>slab": 1.5,
+  "masonry>tiling": 1.5,
+  "plaster>waterproofing": 0.28,
+  "doors>waterproofing": 0.0,
+  "slab>rebar": 0.0,
+  "column>rebar": 0.0,
+  "slab>excavation": 0.0,
+  "backfill>slab": 1.27,
+  "excavation>footing": 1.0,
+  "footing>backfill": 1.5,
+  "backfill>excavation": 0.0,
+  "masonry>steel_frame": 1.19,
+  "steel_frame>column": 0.0,
+  "steel_frame>sog": 0.0,
+  "water_pipe>testing": 0.0,
+  "water_pipe>waterproofing": 0.0,
+  "water_pipe>doors": 0.0,
+  "water_pipe>ceiling": 0.22,
+  "water_pipe>footing": 0.0,
+  "footing>tank": 0.64,
+  "water_pipe>water_heater": 0.04,
+  "water_pipe>conduit": 0.0,
+  "conduit>light_fixture": 1.5,
+  "hvac>wiring_device": 1.34,
+  "fire>conduit": 0.0,
+  "drainage_pipe>testing": 0.0,
+  "conduit>drainage_pipe": 0.5,
+  "fire>testing": 0.39,
+  "blinding>tie_beam": 1.5,
+  "footing>tie_beam": 1.12,
+  "excavation>blinding": 0.86,
+  "sanitary>water_heater": 0.0,
+  "ceiling>joinery": 1.0,
+  "tiling>light_fixture": 0.96,
+  "ceiling>light_fixture": 0.7,
+  "light_fixture>joinery": 1.5,
+  "plaster>joinery": 1.5,
+  "doors>joinery": 0.99,
+  "doors>light_fixture": 0.83,
+  "light_fixture>waterproofing": 0.0,
+  "hvac>testing": 0.0,
+  "hvac>conduit": 0.0,
+  "wiring>ceiling": 0.06,
+  "conduit>ceiling": 0.47,
+  "doors>testing": 0.17,
+  "wiring_device>painting": 0.0,
+  "tiling>fire": 0.0,
+  "tiling>testing": 0.0,
+  "panel_board>doors": 0.0,
+  "painting>testing": 0.0,
+  "hvac>ceiling": 0.0,
+  "tiling>panel_board": 0.0,
+  "conduit>tiling": 1.5,
+  "fire>doors": 0.14,
+  "doors>sanitary": 0.8,
+  "wiring_device>drainage_pipe": 0.0,
+  "drainage_pipe>ceiling": 0.0,
+  "sanitary>fire": 0.0,
+  "sanitary>light_fixture": 0.0,
+  "panel_board>sanitary": 0.96,
+  "tiling>sanitary": 0.51,
+  "drainage_pipe>painting": 0.75,
+  "sanitary>painting": 0.0,
+  "sanitary>testing": 0.0,
+  "waterproofing>drainage_pipe": 0.0,
+  "waterproofing>testing": 0.0,
+  "steel_frame>slab": 0.89,
+  "plaster>wiring": 1.5,
+  "masonry>panel_board": 1.5,
+  "masonry>hvac": 1.5,
+  "masonry>wiring": 0.65,
+  "masonry>conduit": 1.5,
+  "drainage_pipe>plaster": 0.05,
+  "plaster>fire": 1.5,
+  "masonry>drainage_pipe": 1.5,
+  "plaster>panel_board": 1.5,
+  "plaster>hvac": 1.5,
+  "steel_frame>panel_board": 1.0,
+  "slab>panel_board": 1.5,
+  "drainage_pipe>backfill": 0.7,
+  "backfill>sog": 1.5,
+  "tie_beam>sog": 0.96,
+  "backfill>blinding": 0.0,
+  "waterproofing>backfill": 0.0,
+  "blinding>slab": 1.3,
+  "hvac>backfill": 0.21,
+  "tie_beam>slab": 0.0,
+  "tiling>windows": 0.68,
+  "wiring>backfill": 0.28,
+  "external_paving>drainage_pipe": 0.0,
+  "slab>testing": 0.0,
+  "slab>conduit": 0.84,
+  "slab>wiring": 0.7,
+  "slab>joinery": 0.87,
+  "screed>tiling": 0.76,
+  "screed>painting": 0.47,
+  "column>waterproofing": 0.0,
+  "masonry>testing": 1.5,
+  "testing>plaster": 0.0,
+  "formwork>external_paving": 0.42,
+  "screed>footing": 0.0,
+  "plaster>windows": 1.5,
+  "steel_frame>plaster": 0.0,
+  "mobilisation>water_pipe": 0.95,
+  "formwork>backfill": 0.86,
+  "masonry>backfill": 1.0,
+  "steel_frame>hvac": 0.31,
+  "water_heater>testing": 0.0,
+  "excavation>wiring": 0.23,
+  "slab>fence": 0.25,
+  "sog>conduit": 1.5
+ },
+ "rates": {
+  "footing": {
+   "m3": {
+    "median": 18.083,
+    "p25": 2.4,
+    "p75": 64.358,
+    "n": 232,
+    "files": 9,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 88,
+     "HOSPITALS": 57,
+     "ROADS _ BRIDGES": 35,
+     "HOTELS": 32
+    }
+   },
+   "t": {
+    "median": 2.633,
+    "p25": 1.556,
+    "p75": 5.0,
+    "n": 112,
+    "files": 8,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 49,
+     "ROADS _ BRIDGES": 31,
+     "HOTELS": 16,
+     "HIGH RISE BUILDINGS": 10
+    }
+   },
+   "m2": {
+    "median": 28.4,
+    "p25": 9.496,
+    "p75": 57.925,
+    "n": 182,
+    "files": 4,
+    "folders": {
+     "HOSPITALS": 90,
+     "RESIDENTIAL PROJECTS": 68,
+     "HIGH RISE BUILDINGS": 16,
+     "ROADS _ BRIDGES": 8
+    }
+   },
+   "kg": {
+    "median": 168.333,
+    "p25": 49.92,
+    "p75": 1136.65,
+    "n": 72,
+    "files": 3,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 72
+    }
+   },
+   "nr": {
+    "median": 1.12,
+    "p25": 0.05,
+    "p75": 1.16,
+    "n": 26,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 16,
+     "ROADS _ BRIDGES": 10
+    }
+   }
+  },
+  "backfill": {
+   "m3": {
+    "median": 20.72,
+    "p25": 11.36,
+    "p75": 51.4,
+    "n": 193,
+    "files": 4,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 112,
+     "HOSPITALS": 69,
+     "ROADS _ BRIDGES": 7,
+     "AIRORTS": 5
+    }
+   }
+  },
+  "sog": {
+   "m3": {
+    "median": 14.964,
+    "p25": 8.0,
+    "p75": 39.721,
+    "n": 108,
+    "files": 6,
+    "folders": {
+     "HOSPITALS": 48,
+     "RESIDENTIAL PROJECTS": 41,
+     "HOTELS": 11,
+     "AIRORTS": 8
+    }
+   },
+   "m2": {
+    "median": 46.12,
+    "p25": 30.72,
+    "p75": 73.92,
+    "n": 165,
+    "files": 5,
+    "folders": {
+     "HOSPITALS": 89,
+     "RESIDENTIAL PROJECTS": 76
+    }
+   },
+   "kg": {
+    "median": 345.0,
+    "p25": 330.0,
+    "p75": 450.0,
+    "n": 8,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 8
+    }
+   }
+  },
+  "column": {
+   "m3": {
+    "median": 13.333,
+    "p25": 4.217,
+    "p75": 27.72,
+    "n": 394,
+    "files": 7,
+    "folders": {
+     "HIGH RISE BUILDINGS": 120,
+     "HOSPITALS": 119,
+     "RESIDENTIAL PROJECTS": 108,
+     "HOTELS": 35
+    }
+   },
+   "m2": {
+    "median": 35.84,
+    "p25": 15.32,
+    "p75": 400.0,
+    "n": 237,
+    "files": 5,
+    "folders": {
+     "HIGH RISE BUILDINGS": 126,
+     "RESIDENTIAL PROJECTS": 111
+    }
+   },
+   "nr": {
+    "median": 0.533,
+    "p25": 0.333,
+    "p75": 22.4,
+    "n": 52,
+    "files": 2,
+    "folders": {
+     "HIGH RISE BUILDINGS": 36,
+     "RESIDENTIAL PROJECTS": 16
+    }
+   },
+   "t": {
+    "median": 1.533,
+    "p25": 1.533,
+    "p75": 2.689,
+    "n": 209,
+    "files": 3,
+    "folders": {
+     "HIGH RISE BUILDINGS": 120,
+     "RESIDENTIAL PROJECTS": 54,
+     "HOTELS": 35
+    }
+   },
+   "kg": {
+    "median": 111.351,
+    "p25": 94.15,
+    "p75": 285.95,
+    "n": 102,
+    "files": 3,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 102
+    }
+   }
+  },
+  "slab": {
+   "m3": {
+    "median": 33.5,
+    "p25": 13.183,
+    "p75": 494.72,
+    "n": 514,
+    "files": 8,
+    "folders": {
+     "HOSPITALS": 216,
+     "HIGH RISE BUILDINGS": 138,
+     "RESIDENTIAL PROJECTS": 78,
+     "HOTELS": 39
+    }
+   },
+   "m2": {
+    "median": 117.481,
+    "p25": 54.0,
+    "p75": 238.833,
+    "n": 664,
+    "files": 9,
+    "folders": {
+     "HIGH RISE BUILDINGS": 346,
+     "RESIDENTIAL PROJECTS": 179,
+     "HOSPITALS": 90,
+     "HOTELS": 39
+    }
+   },
+   "t": {
+    "median": 6.131,
+    "p25": 0.52,
+    "p75": 10.5,
+    "n": 644,
+    "files": 5,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 401,
+     "HIGH RISE BUILDINGS": 138,
+     "HOSPITALS": 43,
+     "HOTELS": 39
+    }
+   },
+   "m": {
+    "median": 7.2,
+    "p25": 5.0,
+    "p75": 11.7,
+    "n": 32,
+    "files": 3,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 25,
+     "ROADS _ BRIDGES": 6,
+     "HOSPITALS": 1
+    }
+   },
+   "kg": {
+    "median": 808.45,
+    "p25": 542.95,
+    "p75": 2045.44,
+    "n": 78,
+    "files": 3,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 78
+    }
+   }
+  },
+  "rebar": {
+   "m3": {
+    "median": 7.571,
+    "p25": 6.38,
+    "p75": 8.513,
+    "n": 80,
+    "files": 4,
+    "folders": {
+     "HIGH RISE BUILDINGS": 42,
+     "ROADS _ BRIDGES": 34,
+     "RESIDENTIAL PROJECTS": 4
+    }
+   },
+   "t": {
+    "median": 2.94,
+    "p25": 2.35,
+    "p75": 5.744,
+    "n": 424,
+    "files": 3,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 369,
+     "ROADS _ BRIDGES": 33,
+     "HIGH RISE BUILDINGS": 22
+    }
+   },
+   "m2": {
+    "median": 5.72,
+    "p25": 3.575,
+    "p75": 40.0,
+    "n": 63,
+    "files": 2,
+    "folders": {
+     "HIGH RISE BUILDINGS": 60,
+     "ROADS _ BRIDGES": 3
+    }
+   }
+  },
+  "masonry": {
+   "m2": {
+    "median": 29.933,
+    "p25": 17.96,
+    "p75": 44.9,
+    "n": 677,
+    "files": 7,
+    "folders": {
+     "HIGH RISE BUILDINGS": 456,
+     "RESIDENTIAL PROJECTS": 161,
+     "HOSPITALS": 55,
+     "INDUSTRIAL PROJECTS": 5
+    }
+   },
+   "m": {
+    "median": 6.611,
+    "p25": 1.0,
+    "p75": 7.571,
+    "n": 6,
+    "files": 2,
+    "folders": {
+     "HOSPITALS": 5,
+     "ROADS _ BRIDGES": 1
+    }
+   }
+  },
+  "painting": {
+   "m2": {
+    "median": 117.481,
+    "p25": 26.267,
+    "p75": 117.481,
+    "n": 1548,
+    "files": 4,
+    "folders": {
+     "HIGH RISE BUILDINGS": 848,
+     "HOSPITALS": 512,
+     "RESIDENTIAL PROJECTS": 179,
+     "ROADS _ BRIDGES": 9
+    }
+   }
+  },
+  "tiling": {
+   "m2": {
+    "median": 25.0,
+    "p25": 7.8,
+    "p75": 55.75,
+    "n": 1250,
+    "files": 8,
+    "folders": {
+     "HIGH RISE BUILDINGS": 536,
+     "HOSPITALS": 417,
+     "RESIDENTIAL PROJECTS": 272,
+     "ROADS _ BRIDGES": 18
+    }
+   },
+   "m": {
+    "median": 0.595,
+    "p25": 0.595,
+    "p75": 0.595,
+    "n": 5,
+    "files": 2,
+    "folders": {
+     "ROADS _ BRIDGES": 5
+    }
+   }
+  },
+  "waterproofing": {
+   "m2": {
+    "median": 61.88,
+    "p25": 25.6,
+    "p75": 161.667,
+    "n": 359,
+    "files": 9,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 187,
+     "HOSPITALS": 141,
+     "HIGH RISE BUILDINGS": 12,
+     "ROADS _ BRIDGES": 8
+    }
+   }
+  },
+  "blinding": {
+   "m3": {
+    "median": 2.5,
+    "p25": 1.444,
+    "p75": 9.49,
+    "n": 89,
+    "files": 5,
+    "folders": {
+     "ROADS _ BRIDGES": 43,
+     "HOSPITALS": 32,
+     "HIGH RISE BUILDINGS": 10,
+     "RESIDENTIAL PROJECTS": 4
+    }
+   },
+   "m2": {
+    "median": 7.8,
+    "p25": 1.208,
+    "p75": 24.652,
+    "n": 69,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 35,
+     "HOSPITALS": 34
+    }
+   }
+  },
+  "tie_beam": {
+   "m3": {
+    "median": 6.4,
+    "p25": 0.6,
+    "p75": 35.2,
+    "n": 99,
+    "files": 3,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 75,
+     "HOSPITALS": 20,
+     "HIGH RISE BUILDINGS": 4
+    }
+   }
+  },
+  "formwork": {
+   "nr": {
+    "median": 0.333,
+    "p25": 0.333,
+    "p75": 0.333,
+    "n": 452,
+    "files": 2,
+    "folders": {
+     "HIGH RISE BUILDINGS": 432,
+     "RESIDENTIAL PROJECTS": 20
+    }
+   },
+   "m2": {
+    "median": 136.667,
+    "p25": 3.36,
+    "p75": 136.667,
+    "n": 174,
+    "files": 2,
+    "folders": {
+     "HIGH RISE BUILDINGS": 108,
+     "RESIDENTIAL PROJECTS": 66
+    }
+   }
+  },
+  "plaster": {
+   "m2": {
+    "median": 147.321,
+    "p25": 112.419,
+    "p75": 147.321,
+    "n": 1015,
+    "files": 3,
+    "folders": {
+     "HIGH RISE BUILDINGS": 908,
+     "RESIDENTIAL PROJECTS": 106,
+     "HOSPITALS": 1
+    }
+   }
+  },
+  "ceiling": {
+   "m2": {
+    "median": 25.8,
+    "p25": 5.194,
+    "p75": 48.93,
+    "n": 594,
+    "files": 2,
+    "folders": {
+     "HOSPITALS": 544,
+     "RESIDENTIAL PROJECTS": 50
+    }
+   }
+  },
+  "doors": {
+   "nr": {
+    "median": 1.361,
+    "p25": 0.53,
+    "p75": 2.5,
+    "n": 364,
+    "files": 3,
+    "folders": {
+     "HOSPITALS": 246,
+     "RESIDENTIAL PROJECTS": 115,
+     "ROADS _ BRIDGES": 3
+    }
+   }
+  },
+  "sanitary": {},
+  "steel_frame": {
+   "t": {
+    "median": 21.692,
+    "p25": 8.747,
+    "p75": 52.6,
+    "n": 109,
+    "files": 4,
+    "folders": {
+     "HOSPITALS": 106,
+     "INDUSTRIAL PROJECTS": 2,
+     "RESIDENTIAL PROJECTS": 1
+    }
+   }
+  },
+  "fire": {
+   "m2": {
+    "median": 319.636,
+    "p25": 253.7,
+    "p75": 387.736,
+    "n": 98,
+    "files": 2,
+    "folders": {
+     "HOSPITALS": 91,
+     "RESIDENTIAL PROJECTS": 7
+    }
+   },
+   "m": {
+    "median": 7.956,
+    "p25": 5.88,
+    "p75": 8.6,
+    "n": 35,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 32,
+     "HOSPITALS": 3
+    }
+   },
+   "nr": {
+    "median": 3.46,
+    "p25": 0.96,
+    "p75": 5.88,
+    "n": 110,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 109,
+     "HOSPITALS": 1
+    }
+   }
+  },
+  "panel_board": {
+   "m2": {
+    "median": 11.905,
+    "p25": 6.667,
+    "p75": 26.316,
+    "n": 105,
+    "files": 5,
+    "folders": {
+     "HOSPITALS": 64,
+     "INDUSTRIAL PROJECTS": 26,
+     "RESIDENTIAL PROJECTS": 15
+    }
+   }
+  },
+  "excavation": {
+   "m3": {
+    "median": 20.64,
+    "p25": 4.6,
+    "p75": 51.4,
+    "n": 448,
+    "files": 3,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 282,
+     "ROADS _ BRIDGES": 132,
+     "HOSPITALS": 34
+    }
+   }
+  },
+  "hvac": {
+   "m": {
+    "median": 33.92,
+    "p25": 5.12,
+    "p75": 87.85,
+    "n": 123,
+    "files": 3,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 105,
+     "ROADS _ BRIDGES": 18
+    }
+   },
+   "nr": {
+    "median": 1.16,
+    "p25": 0.2,
+    "p75": 2.4,
+    "n": 172,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 170,
+     "ROADS _ BRIDGES": 2
+    }
+   }
+  },
+  "landscape": {},
+  "drainage_pipe": {
+   "m3": {
+    "median": 0.45,
+    "p25": 0.36,
+    "p75": 14.4,
+    "n": 27,
+    "files": 3,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 18,
+     "HOSPITALS": 6,
+     "ROADS _ BRIDGES": 3
+    }
+   },
+   "m2": {
+    "median": 31.358,
+    "p25": 24.778,
+    "p75": 79.167,
+    "n": 8,
+    "files": 2,
+    "folders": {
+     "HOSPITALS": 6,
+     "ROADS _ BRIDGES": 2
+    }
+   },
+   "m": {
+    "median": 13.778,
+    "p25": 4.6,
+    "p75": 16.5,
+    "n": 117,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 94,
+     "ROADS _ BRIDGES": 23
+    }
+   }
+  },
+  "windows": {},
+  "wiring_device": {},
+  "joinery": {
+   "nr": {
+    "median": 0.96,
+    "p25": 0.8,
+    "p75": 2.0,
+    "n": 154,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 148,
+     "HOSPITALS": 6
+    }
+   },
+   "m": {
+    "median": 4.592,
+    "p25": 3.84,
+    "p75": 16.989,
+    "n": 12,
+    "files": 2,
+    "folders": {
+     "HOSPITALS": 6,
+     "RESIDENTIAL PROJECTS": 6
+    }
+   }
+  },
+  "light_fixture": {
+   "m2": {
+    "median": 8.96,
+    "p25": 7.56,
+    "p75": 9.2,
+    "n": 24,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 22,
+     "HOSPITALS": 2
+    }
+   },
+   "nr": {
+    "median": 1.58,
+    "p25": 0.6,
+    "p75": 19.2,
+    "n": 110,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 92,
+     "ROADS _ BRIDGES": 18
+    }
+   }
+  },
+  "tank": {},
+  "screed": {},
+  "conduit": {},
+  "wiring": {
+   "m": {
+    "median": 14.4,
+    "p25": 7.6,
+    "p75": 23.08,
+    "n": 176,
+    "files": 3,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 158,
+     "ROADS _ BRIDGES": 18
+    }
+   },
+   "nr": {
+    "median": 0.106,
+    "p25": 0.013,
+    "p75": 0.437,
+    "n": 24,
+    "files": 2,
+    "folders": {
+     "ROADS _ BRIDGES": 21,
+     "RESIDENTIAL PROJECTS": 3
+    }
+   }
+  },
+  "testing": {},
+  "water_heater": {},
+  "water_pipe": {},
+  "external_paving": {
+   "m": {
+    "median": 20.0,
+    "p25": 14.4,
+    "p75": 28.8,
+    "n": 81,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 70,
+     "ROADS _ BRIDGES": 11
+    }
+   },
+   "nr": {
+    "median": 12.0,
+    "p25": 0.64,
+    "p75": 49.8,
+    "n": 35,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 32,
+     "ROADS _ BRIDGES": 3
+    }
+   },
+   "m2": {
+    "median": 0.458,
+    "p25": 0.167,
+    "p75": 7.75,
+    "n": 310,
+    "files": 2,
+    "folders": {
+     "ROADS _ BRIDGES": 278,
+     "RESIDENTIAL PROJECTS": 32
+    }
+   },
+   "m3": {
+    "median": 382.6,
+    "p25": 251.8,
+    "p75": 393.4,
+    "n": 19,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 16,
+     "ROADS _ BRIDGES": 3
+    }
+   }
+  },
+  "fence": {
+   "m2": {
+    "median": 9.24,
+    "p25": 6.0,
+    "p75": 11.0,
+    "n": 36,
+    "files": 2,
+    "folders": {
+     "RESIDENTIAL PROJECTS": 34,
+     "ROADS _ BRIDGES": 2
+    }
+   }
+  },
+  "data": {}
+ },
+ "fits": {
+  "footing": {
+   "m3": {
+    "size": 174.0,
+    "a": 10.4674,
+    "b": 0,
+    "n": 232,
+    "files": 9
+   },
+   "t": {
+    "size": 26.83,
+    "a": 5.9819,
+    "b": 0.148,
+    "n": 112,
+    "files": 8
+   },
+   "m2": {
+    "size": 580.0,
+    "a": 8.5359,
+    "b": 0.147,
+    "n": 182,
+    "files": 4
+   },
+   "kg": {
+    "size": 2442.74,
+    "a": 16.2334,
+    "b": 0.014,
+    "n": 72,
+    "files": 3
+   },
+   "nr": {
+    "size": 29.0,
+    "a": 27.355,
+    "b": 0,
+    "n": 26,
+    "files": 2
+   }
+  },
+  "backfill": {
+   "m3": {
+    "size": 372.0,
+    "a": 17.1231,
+    "b": 0,
+    "n": 193,
+    "files": 4
+   }
+  },
+  "sog": {
+   "m3": {
+    "size": 200.0,
+    "a": 2.5155,
+    "b": 0.293,
+    "n": 108,
+    "files": 6
+   },
+   "m2": {
+    "size": 855.0,
+    "a": 5.2956,
+    "b": 0.186,
+    "n": 165,
+    "files": 5
+   }
+  },
+  "column": {
+   "m3": {
+    "size": 80.0,
+    "a": 6.2593,
+    "b": 0.091,
+    "n": 394,
+    "files": 7
+   },
+   "m2": {
+    "size": 896.0,
+    "a": 11.1883,
+    "b": 0,
+    "n": 237,
+    "files": 5
+   },
+   "nr": {
+    "size": 8.0,
+    "a": 11.9264,
+    "b": 0.111,
+    "n": 52,
+    "files": 2
+   },
+   "t": {
+    "size": 9.2,
+    "a": 2.4203,
+    "b": 0.363,
+    "n": 209,
+    "files": 3
+   },
+   "kg": {
+    "size": 2669.0,
+    "a": 3.8767,
+    "b": 0.212,
+    "n": 102,
+    "files": 3
+   }
+  },
+  "slab": {
+   "m3": {
+    "size": 344.5,
+    "a": 5.6739,
+    "b": 0,
+    "n": 514,
+    "files": 8
+   },
+   "m2": {
+    "size": 1174.81,
+    "a": 11.859,
+    "b": 0,
+    "n": 664,
+    "files": 9
+   },
+   "t": {
+    "size": 44.94,
+    "a": 3.0145,
+    "b": 0.216,
+    "n": 644,
+    "files": 5
+   },
+   "m": {
+    "size": 144.0,
+    "a": 20.8594,
+    "b": 0,
+    "n": 32,
+    "files": 3
+   },
+   "kg": {
+    "size": 20151.0,
+    "a": 4.9673,
+    "b": 0.151,
+    "n": 78,
+    "files": 3
+   }
+  },
+  "rebar": {
+   "m3": {
+    "size": 79.32,
+    "a": 13.1466,
+    "b": 0,
+    "n": 80,
+    "files": 4
+   },
+   "t": {
+    "size": 12.75,
+    "a": 2.3263,
+    "b": 0.216,
+    "n": 424,
+    "files": 3
+   },
+   "m2": {
+    "size": 57.2,
+    "a": 9.4232,
+    "b": 0.027,
+    "n": 63,
+    "files": 2
+   }
+  },
+  "masonry": {
+   "m2": {
+    "size": 359.2,
+    "a": 8.4304,
+    "b": 0.084,
+    "n": 677,
+    "files": 7
+   }
+  },
+  "painting": {
+   "m2": {
+    "size": 1174.81,
+    "a": 13.1406,
+    "b": 0,
+    "n": 1548,
+    "files": 4
+   }
+  },
+  "tiling": {
+   "m2": {
+    "size": 500.0,
+    "a": 19.4447,
+    "b": 0,
+    "n": 1250,
+    "files": 8
+   }
+  },
+  "waterproofing": {
+   "m2": {
+    "size": 1082.0,
+    "a": 14.7315,
+    "b": 0,
+    "n": 359,
+    "files": 9
+   }
+  },
+  "blinding": {
+   "m3": {
+    "size": 15.78,
+    "a": 7.8543,
+    "b": 0.07,
+    "n": 89,
+    "files": 5
+   },
+   "m2": {
+    "size": 83.0,
+    "a": 8.8057,
+    "b": 0.133,
+    "n": 69,
+    "files": 2
+   }
+  },
+  "tie_beam": {
+   "m3": {
+    "size": 160.0,
+    "a": 23.0743,
+    "b": 0,
+    "n": 99,
+    "files": 3
+   }
+  },
+  "formwork": {
+   "nr": {
+    "size": 2.0,
+    "a": 4.0871,
+    "b": 0.487,
+    "n": 452,
+    "files": 2
+   },
+   "m2": {
+    "size": 820.0,
+    "a": 10.1783,
+    "b": 0,
+    "n": 174,
+    "files": 2
+   }
+  },
+  "plaster": {
+   "m2": {
+    "size": 1686.29,
+    "a": 3.2053,
+    "b": 0.137,
+    "n": 1015,
+    "files": 3
+   }
+  },
+  "ceiling": {
+   "m2": {
+    "size": 417.0,
+    "a": 17.5282,
+    "b": 0.01,
+    "n": 594,
+    "files": 2
+   }
+  },
+  "doors": {
+   "nr": {
+    "size": 30.0,
+    "a": 8.3984,
+    "b": 0.263,
+    "n": 364,
+    "files": 3
+   }
+  },
+  "steel_frame": {
+   "t": {
+    "size": 210.0,
+    "a": 4.2766,
+    "b": 0.133,
+    "n": 109,
+    "files": 4
+   }
+  },
+  "fire": {
+   "m2": {
+    "size": 3832.1,
+    "a": 12.746,
+    "b": 0,
+    "n": 98,
+    "files": 2
+   },
+   "m": {
+    "size": 215.0,
+    "a": 5.9868,
+    "b": 0.29,
+    "n": 35,
+    "files": 2
+   },
+   "nr": {
+    "size": 90.99,
+    "a": 12.2167,
+    "b": 0.147,
+    "n": 110,
+    "files": 2
+   }
+  },
+  "panel_board": {
+   "m2": {
+    "size": 356.0,
+    "a": 6.5975,
+    "b": 0.248,
+    "n": 105,
+    "files": 5
+   }
+  },
+  "excavation": {
+   "m3": {
+    "size": 211.0,
+    "a": 7.5394,
+    "b": 0.115,
+    "n": 448,
+    "files": 3
+   }
+  },
+  "drainage_pipe": {
+   "m3": {
+    "size": 9.0,
+    "a": 19.8968,
+    "b": 0,
+    "n": 27,
+    "files": 3
+   },
+   "m": {
+    "size": 248.0,
+    "a": 16.3214,
+    "b": 0.038,
+    "n": 117,
+    "files": 2
+   }
+  },
+  "joinery": {
+   "nr": {
+    "size": 24.0,
+    "a": 10.7311,
+    "b": 0.207,
+    "n": 154,
+    "files": 2
+   },
+   "m": {
+    "size": 156.73,
+    "a": 4.541,
+    "b": 0.387,
+    "n": 12,
+    "files": 2
+   }
+  },
+  "light_fixture": {
+   "m2": {
+    "size": 209.53,
+    "a": 0.7026,
+    "b": 0.659,
+    "n": 24,
+    "files": 2
+   },
+   "nr": {
+    "size": 50.38,
+    "a": 31.3614,
+    "b": 0,
+    "n": 110,
+    "files": 2
+   }
+  },
+  "wiring": {
+   "m": {
+    "size": 288.0,
+    "a": 4.8311,
+    "b": 0.274,
+    "n": 176,
+    "files": 3
+   },
+   "nr": {
+    "size": 7.75,
+    "a": 155.3283,
+    "b": 0.12,
+    "n": 24,
+    "files": 2
+   }
+  },
+  "hvac": {
+   "m": {
+    "size": 684.0,
+    "a": 15.2904,
+    "b": 0.075,
+    "n": 123,
+    "files": 3
+   },
+   "nr": {
+    "size": 22.45,
+    "a": 19.3513,
+    "b": 0.042,
+    "n": 172,
+    "files": 2
+   }
+  },
+  "external_paving": {
+   "m": {
+    "size": 288.0,
+    "a": 1.8341,
+    "b": 0.336,
+    "n": 81,
+    "files": 2
+   },
+   "nr": {
+    "size": 60.0,
+    "a": 12.4976,
+    "b": 0,
+    "n": 35,
+    "files": 2
+   },
+   "m2": {
+    "size": 11.0,
+    "a": 22.1132,
+    "b": 0,
+    "n": 310,
+    "files": 2
+   },
+   "m3": {
+    "size": 1913.0,
+    "a": 0.1458,
+    "b": 0.468,
+    "n": 19,
+    "files": 2
+   }
+  },
+  "fence": {
+   "m2": {
+    "size": 231.0,
+    "a": 24.4484,
+    "b": 0,
+    "n": 36,
+    "files": 2
+   }
+  }
+ },
+ "durations": {
+  "slab": {
+   "median": 6.0,
+   "p25": 4.0,
+   "p75": 12.0,
+   "n": 8889
+  },
+  "landscape": {
+   "median": 16.0,
+   "p25": 14.0,
+   "p75": 30.0,
+   "n": 93
+  },
+  "fire": {
+   "median": 12.0,
+   "p25": 7.5,
+   "p75": 25.0,
+   "n": 4645
+  },
+  "hvac": {
+   "median": 16.0,
+   "p25": 10.0,
+   "p75": 25.0,
+   "n": 4099
+  },
+  "water_pipe": {
+   "median": 14.0,
+   "p25": 12.0,
+   "p75": 30.0,
+   "n": 7490
+  },
+  "external_paving": {
+   "median": 12.0,
+   "p25": 6.0,
+   "p75": 20.0,
+   "n": 471
+  },
+  "light_fixture": {
+   "median": 13.5,
+   "p25": 8.0,
+   "p75": 20.0,
+   "n": 2139
+  },
+  "wiring": {
+   "median": 14.0,
+   "p25": 8.0,
+   "p75": 25.0,
+   "n": 9125
+  },
+  "wiring_device": {
+   "median": 12.0,
+   "p25": 7.5,
+   "p75": 18.0,
+   "n": 1295
+  },
+  "panel_board": {
+   "median": 13.5,
+   "p25": 8.0,
+   "p75": 25.0,
+   "n": 2863
+  },
+  "conduit": {
+   "median": 9.0,
+   "p25": 5.25,
+   "p75": 14.25,
+   "n": 2804
+  },
+  "drainage_pipe": {
+   "median": 12.0,
+   "p25": 7.5,
+   "p75": 21.0,
+   "n": 3975
+  },
+  "sanitary": {
+   "median": 18.0,
+   "p25": 13.5,
+   "p75": 36.0,
+   "n": 813
+  },
+  "joinery": {
+   "median": 12.0,
+   "p25": 8.0,
+   "p75": 15.0,
+   "n": 1106
+  },
+  "tank": {
+   "median": 15.0,
+   "p25": 10.0,
+   "p75": 25.0,
+   "n": 138
+  },
+  "footing": {
+   "median": 9.0,
+   "p25": 5.0,
+   "p75": 18.0,
+   "n": 1617
+  },
+  "doors": {
+   "median": 10.0,
+   "p25": 5.0,
+   "p75": 18.0,
+   "n": 3799
+  },
+  "waterproofing": {
+   "median": 10.0,
+   "p25": 5.0,
+   "p75": 18.0,
+   "n": 1440
+  },
+  "column": {
+   "median": 6.0,
+   "p25": 4.0,
+   "p75": 14.0,
+   "n": 2573
+  },
+  "masonry": {
+   "median": 15.0,
+   "p25": 10.0,
+   "p75": 20.0,
+   "n": 3485
+  },
+  "sog": {
+   "median": 7.0,
+   "p25": 2.0,
+   "p75": 14.0,
+   "n": 729
+  },
+  "testing": {
+   "median": 10.0,
+   "p25": 6.0,
+   "p75": 16.0,
+   "n": 3237
+  },
+  "windows": {
+   "median": 14.0,
+   "p25": 8.0,
+   "p75": 20.0,
+   "n": 426
+  },
+  "formwork": {
+   "median": 4.0,
+   "p25": 2.0,
+   "p75": 7.0,
+   "n": 727
+  },
+  "rebar": {
+   "median": 5.0,
+   "p25": 2.25,
+   "p75": 10.0,
+   "n": 741
+  },
+  "blinding": {
+   "median": 6.0,
+   "p25": 2.0,
+   "p75": 12.0,
+   "n": 419
+  },
+  "plaster": {
+   "median": 12.0,
+   "p25": 6.0,
+   "p75": 15.0,
+   "n": 2264
+  },
+  "painting": {
+   "median": 10.0,
+   "p25": 10.0,
+   "p75": 15.0,
+   "n": 4095
+  },
+  "tiling": {
+   "median": 16.0,
+   "p25": 12.0,
+   "p75": 20.0,
+   "n": 2882
+  },
+  "ceiling": {
+   "median": 20.0,
+   "p25": 15.0,
+   "p75": 30.0,
+   "n": 3762
+  },
+  "excavation": {
+   "median": 12.0,
+   "p25": 5.62,
+   "p75": 25.0,
+   "n": 603
+  },
+  "backfill": {
+   "median": 14.0,
+   "p25": 5.0,
+   "p75": 25.0,
+   "n": 452
+  },
+  "steel_frame": {
+   "median": 14.0,
+   "p25": 6.0,
+   "p75": 30.0,
+   "n": 436
+  },
+  "mobilisation": {
+   "median": 20.0,
+   "p25": 8.0,
+   "p75": 30.0,
+   "n": 93
+  },
+  "fence": {
+   "median": 25.0,
+   "p25": 1.0,
+   "p75": 50.0,
+   "n": 217
+  },
+  "water_heater": {
+   "median": 7.5,
+   "p25": 7.5,
+   "p75": 12.0,
+   "n": 367
+  },
+  "tie_beam": {
+   "median": 12.0,
+   "p25": 6.0,
+   "p75": 25.0,
+   "n": 237
+  },
+  "screed": {
+   "median": 12.0,
+   "p25": 6.0,
+   "p75": 20.0,
+   "n": 212
+  },
+  "data": {
+   "median": 12.0,
+   "p25": 10.0,
+   "p75": 25.0,
+   "n": 40
+  }
+ },
+ "sequence": [
+  {
+   "pred": "conduit",
+   "succ": "wiring",
+   "n": 4451,
+   "against": 203,
+   "type": "FS",
+   "share": 0.86,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "wiring",
+   "succ": "ceiling",
+   "n": 3987,
+   "against": 49,
+   "type": "FS",
+   "share": 0.85,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "hvac",
+   "succ": "ceiling",
+   "n": 2181,
+   "against": 86,
+   "type": "FS",
+   "share": 0.66,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "ceiling",
+   "n": 1885,
+   "against": 180,
+   "type": "FS",
+   "share": 0.71,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "painting",
+   "succ": "testing",
+   "n": 1874,
+   "against": 58,
+   "type": "FS",
+   "share": 0.9,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "plaster",
+   "succ": "wiring",
+   "n": 1768,
+   "against": 0,
+   "type": "FS",
+   "share": 0.91,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "ceiling",
+   "succ": "painting",
+   "n": 1746,
+   "against": 248,
+   "type": "FS",
+   "share": 0.63,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "tiling",
+   "succ": "doors",
+   "n": 1606,
+   "against": 182,
+   "type": "FS",
+   "share": 0.63,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "plaster",
+   "n": 1567,
+   "against": 3,
+   "type": "FS",
+   "share": 0.88,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "slab",
+   "succ": "masonry",
+   "n": 1494,
+   "against": 191,
+   "type": "FS",
+   "share": 0.87,
+   "lag_days": 10.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "wiring",
+   "n": 1373,
+   "against": 4,
+   "type": "FS",
+   "share": 0.96,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "wiring",
+   "succ": "testing",
+   "n": 1368,
+   "against": 132,
+   "type": "FS",
+   "share": 0.66,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "conduit",
+   "succ": "plaster",
+   "n": 1367,
+   "against": 35,
+   "type": "SS",
+   "share": 0.49,
+   "lag_days": 5.0
+  },
+  {
+   "pred": "panel_board",
+   "succ": "testing",
+   "n": 1354,
+   "against": 243,
+   "type": "FS",
+   "share": 0.98,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "plaster",
+   "succ": "painting",
+   "n": 1304,
+   "against": 85,
+   "type": "FS",
+   "share": 0.83,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "conduit",
+   "n": 1295,
+   "against": 2,
+   "type": "FS",
+   "share": 0.35,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "wiring",
+   "succ": "panel_board",
+   "n": 1253,
+   "against": 570,
+   "type": "FS",
+   "share": 0.9,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "wiring",
+   "succ": "light_fixture",
+   "n": 1196,
+   "against": 354,
+   "type": "FS",
+   "share": 0.98,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "drainage_pipe",
+   "succ": "ceiling",
+   "n": 1082,
+   "against": 147,
+   "type": "FS",
+   "share": 0.59,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "conduit",
+   "n": 1066,
+   "against": 12,
+   "type": "FS",
+   "share": 0.94,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "drainage_pipe",
+   "n": 740,
+   "against": 307,
+   "type": "FS",
+   "share": 0.53,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "doors",
+   "n": 737,
+   "against": 1,
+   "type": "FS",
+   "share": 0.82,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "drainage_pipe",
+   "n": 687,
+   "against": 2,
+   "type": "SS",
+   "share": 0.42,
+   "lag_days": 6.0
+  },
+  {
+   "pred": "wiring",
+   "succ": "wiring_device",
+   "n": 666,
+   "against": 20,
+   "type": "FS",
+   "share": 0.89,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "slab",
+   "succ": "rebar",
+   "n": 641,
+   "against": 51,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "ceiling",
+   "succ": "light_fixture",
+   "n": 640,
+   "against": 172,
+   "type": "FS",
+   "share": 0.6,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "waterproofing",
+   "succ": "tiling",
+   "n": 630,
+   "against": 1,
+   "type": "FS",
+   "share": 0.84,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "drainage_pipe",
+   "succ": "testing",
+   "n": 628,
+   "against": 208,
+   "type": "FS",
+   "share": 0.65,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "ceiling",
+   "succ": "doors",
+   "n": 600,
+   "against": 18,
+   "type": "FS",
+   "share": 0.7,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "doors",
+   "succ": "testing",
+   "n": 589,
+   "against": 0,
+   "type": "FS",
+   "share": 0.88,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "fire",
+   "succ": "testing",
+   "n": 581,
+   "against": 35,
+   "type": "FS",
+   "share": 0.77,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "tiling",
+   "succ": "testing",
+   "n": 522,
+   "against": 98,
+   "type": "FS",
+   "share": 0.86,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "plaster",
+   "succ": "ceiling",
+   "n": 511,
+   "against": 54,
+   "type": "FS",
+   "share": 0.76,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "water_heater",
+   "succ": "ceiling",
+   "n": 476,
+   "against": 95,
+   "type": "SS",
+   "share": 0.63,
+   "lag_days": 10.0
+  },
+  {
+   "pred": "tiling",
+   "succ": "sanitary",
+   "n": 471,
+   "against": 0,
+   "type": "FS",
+   "share": 0.84,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "hvac",
+   "n": 464,
+   "against": 170,
+   "type": "SS",
+   "share": 0.76,
+   "lag_days": 6.0
+  },
+  {
+   "pred": "plaster",
+   "succ": "tiling",
+   "n": 456,
+   "against": 2,
+   "type": "FS",
+   "share": 0.89,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "slab",
+   "succ": "testing",
+   "n": 431,
+   "against": 129,
+   "type": "FS",
+   "share": 0.89,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "rebar",
+   "succ": "formwork",
+   "n": 413,
+   "against": 34,
+   "type": "FF",
+   "share": 0.9,
+   "lag_days": 1.0
+  },
+  {
+   "pred": "plaster",
+   "succ": "hvac",
+   "n": 400,
+   "against": 0,
+   "type": "FS",
+   "share": 0.38,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "footing",
+   "succ": "column",
+   "n": 398,
+   "against": 67,
+   "type": "FS",
+   "share": 0.63,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "tiling",
+   "succ": "fire",
+   "n": 389,
+   "against": 160,
+   "type": "FS",
+   "share": 0.86,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "hvac",
+   "succ": "wiring_device",
+   "n": 376,
+   "against": 153,
+   "type": "FS",
+   "share": 0.97,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "sanitary",
+   "succ": "testing",
+   "n": 371,
+   "against": 0,
+   "type": "FS",
+   "share": 0.85,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "ceiling",
+   "succ": "joinery",
+   "n": 367,
+   "against": 41,
+   "type": "FS",
+   "share": 0.84,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "plaster",
+   "succ": "waterproofing",
+   "n": 361,
+   "against": 0,
+   "type": "FS",
+   "share": 0.74,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "wiring",
+   "n": 343,
+   "against": 93,
+   "type": "FS",
+   "share": 0.62,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "conduit",
+   "succ": "panel_board",
+   "n": 343,
+   "against": 0,
+   "type": "FS",
+   "share": 0.96,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "slab",
+   "succ": "wiring",
+   "n": 343,
+   "against": 129,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "doors",
+   "succ": "sanitary",
+   "n": 324,
+   "against": 67,
+   "type": "FS",
+   "share": 0.6,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "wiring_device",
+   "succ": "testing",
+   "n": 289,
+   "against": 9,
+   "type": "FS",
+   "share": 0.78,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "excavation",
+   "succ": "footing",
+   "n": 287,
+   "against": 28,
+   "type": "FS",
+   "share": 0.44,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "plaster",
+   "succ": "windows",
+   "n": 280,
+   "against": 0,
+   "type": "FS",
+   "share": 0.86,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "light_fixture",
+   "succ": "fire",
+   "n": 272,
+   "against": 72,
+   "type": "FS",
+   "share": 0.99,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "water_heater",
+   "n": 268,
+   "against": 2,
+   "type": "SS",
+   "share": 0.37,
+   "lag_days": 3.0
+  },
+  {
+   "pred": "slab",
+   "succ": "doors",
+   "n": 267,
+   "against": 129,
+   "type": "FS",
+   "share": 0.7,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "drainage_pipe",
+   "succ": "plaster",
+   "n": 266,
+   "against": 76,
+   "type": "FS",
+   "share": 0.41,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "tiling",
+   "succ": "light_fixture",
+   "n": 260,
+   "against": 1,
+   "type": "FS",
+   "share": 0.8,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "tiling",
+   "succ": "slab",
+   "n": 257,
+   "against": 21,
+   "type": "FF",
+   "share": 0.46,
+   "lag_days": 7.0
+  },
+  {
+   "pred": "screed",
+   "succ": "tiling",
+   "n": 252,
+   "against": 1,
+   "type": "FF",
+   "share": 0.46,
+   "lag_days": 13.0
+  },
+  {
+   "pred": "joinery",
+   "succ": "testing",
+   "n": 241,
+   "against": 0,
+   "type": "FS",
+   "share": 0.63,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "hvac",
+   "succ": "testing",
+   "n": 240,
+   "against": 42,
+   "type": "FS",
+   "share": 0.82,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "waterproofing",
+   "n": 240,
+   "against": 21,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "backfill",
+   "succ": "excavation",
+   "n": 227,
+   "against": 48,
+   "type": "FS",
+   "share": 0.62,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "tiling",
+   "succ": "panel_board",
+   "n": 221,
+   "against": 58,
+   "type": "FS",
+   "share": 0.98,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "panel_board",
+   "succ": "light_fixture",
+   "n": 214,
+   "against": 2,
+   "type": "FS",
+   "share": 0.98,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "tiling",
+   "succ": "windows",
+   "n": 210,
+   "against": 9,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "panel_board",
+   "succ": "sanitary",
+   "n": 207,
+   "against": 0,
+   "type": "FS",
+   "share": 0.86,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "wiring_device",
+   "succ": "fire",
+   "n": 206,
+   "against": 11,
+   "type": "FS",
+   "share": 0.98,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "testing",
+   "n": 199,
+   "against": 64,
+   "type": "FS",
+   "share": 0.8,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "doors",
+   "succ": "joinery",
+   "n": 188,
+   "against": 9,
+   "type": "FS",
+   "share": 0.51,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "fire",
+   "succ": "conduit",
+   "n": 188,
+   "against": 5,
+   "type": "FS",
+   "share": 0.99,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "plaster",
+   "succ": "fire",
+   "n": 184,
+   "against": 2,
+   "type": "FS",
+   "share": 0.37,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "blinding",
+   "succ": "footing",
+   "n": 184,
+   "against": 91,
+   "type": "FS",
+   "share": 0.74,
+   "lag_days": 1.0
+  },
+  {
+   "pred": "tie_beam",
+   "succ": "sog",
+   "n": 179,
+   "against": 58,
+   "type": "FF",
+   "share": 0.46,
+   "lag_days": 4.0
+  },
+  {
+   "pred": "plaster",
+   "succ": "panel_board",
+   "n": 173,
+   "against": 78,
+   "type": "SS",
+   "share": 0.65,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "panel_board",
+   "n": 168,
+   "against": 0,
+   "type": "FS",
+   "share": 0.63,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "conduit",
+   "succ": "ceiling",
+   "n": 164,
+   "against": 0,
+   "type": "SS",
+   "share": 0.74,
+   "lag_days": 10.0
+  },
+  {
+   "pred": "wiring_device",
+   "succ": "painting",
+   "n": 160,
+   "against": 64,
+   "type": "FF",
+   "share": 0.79,
+   "lag_days": 4.0
+  },
+  {
+   "pred": "conduit",
+   "succ": "testing",
+   "n": 154,
+   "against": 0,
+   "type": "FS",
+   "share": 0.99,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "column",
+   "n": 150,
+   "against": 4,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "conduit",
+   "succ": "light_fixture",
+   "n": 148,
+   "against": 0,
+   "type": "FS",
+   "share": 0.89,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "waterproofing",
+   "succ": "drainage_pipe",
+   "n": 146,
+   "against": 10,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "blinding",
+   "succ": "waterproofing",
+   "n": 141,
+   "against": 42,
+   "type": "SS",
+   "share": 0.38,
+   "lag_days": 5.0
+  },
+  {
+   "pred": "slab",
+   "succ": "panel_board",
+   "n": 137,
+   "against": 4,
+   "type": "FS",
+   "share": 0.93,
+   "lag_days": 14.0
+  },
+  {
+   "pred": "testing",
+   "succ": "plaster",
+   "n": 136,
+   "against": 6,
+   "type": "FS",
+   "share": 0.34,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "backfill",
+   "succ": "sog",
+   "n": 135,
+   "against": 1,
+   "type": "FS",
+   "share": 0.96,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "waterproofing",
+   "succ": "footing",
+   "n": 135,
+   "against": 24,
+   "type": "FS",
+   "share": 0.6,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "plaster",
+   "succ": "slab",
+   "n": 135,
+   "against": 46,
+   "type": "FS",
+   "share": 0.97,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "sanitary",
+   "succ": "painting",
+   "n": 132,
+   "against": 1,
+   "type": "FF",
+   "share": 1.0,
+   "lag_days": 4.0
+  },
+  {
+   "pred": "light_fixture",
+   "succ": "joinery",
+   "n": 130,
+   "against": 1,
+   "type": "SS",
+   "share": 0.83,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "sanitary",
+   "succ": "fire",
+   "n": 128,
+   "against": 1,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "column",
+   "succ": "masonry",
+   "n": 127,
+   "against": 25,
+   "type": "FS",
+   "share": 0.68,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "footing",
+   "succ": "backfill",
+   "n": 118,
+   "against": 2,
+   "type": "FS",
+   "share": 0.54,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "drainage_pipe",
+   "succ": "screed",
+   "n": 108,
+   "against": 5,
+   "type": "SS",
+   "share": 0.5,
+   "lag_days": 6.0
+  },
+  {
+   "pred": "doors",
+   "succ": "light_fixture",
+   "n": 107,
+   "against": 27,
+   "type": "SS",
+   "share": 0.93,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "testing",
+   "n": 107,
+   "against": 2,
+   "type": "FF",
+   "share": 0.42,
+   "lag_days": 7.0
+  },
+  {
+   "pred": "column",
+   "succ": "rebar",
+   "n": 104,
+   "against": 4,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "steel_frame",
+   "succ": "slab",
+   "n": 102,
+   "against": 25,
+   "type": "FS",
+   "share": 0.96,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "mobilisation",
+   "succ": "excavation",
+   "n": 99,
+   "against": 0,
+   "type": "FS",
+   "share": 0.93,
+   "lag_days": 30.0
+  },
+  {
+   "pred": "sanitary",
+   "succ": "light_fixture",
+   "n": 96,
+   "against": 25,
+   "type": "FF",
+   "share": 0.96,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "sanitary",
+   "succ": "water_heater",
+   "n": 95,
+   "against": 5,
+   "type": "SS",
+   "share": 0.46,
+   "lag_days": 5.0
+  },
+  {
+   "pred": "panel_board",
+   "succ": "fire",
+   "n": 91,
+   "against": 33,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "backfill",
+   "succ": "blinding",
+   "n": 90,
+   "against": 0,
+   "type": "FS",
+   "share": 0.89,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "excavation",
+   "succ": "blinding",
+   "n": 89,
+   "against": 7,
+   "type": "FS",
+   "share": 0.89,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "painting",
+   "succ": "waterproofing",
+   "n": 83,
+   "against": 9,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "backfill",
+   "succ": "slab",
+   "n": 79,
+   "against": 10,
+   "type": "FS",
+   "share": 0.99,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "sog",
+   "succ": "conduit",
+   "n": 77,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 1.0
+  },
+  {
+   "pred": "drainage_pipe",
+   "succ": "painting",
+   "n": 76,
+   "against": 35,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "screed",
+   "succ": "painting",
+   "n": 75,
+   "against": 0,
+   "type": "FS",
+   "share": 0.47,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "column",
+   "succ": "waterproofing",
+   "n": 74,
+   "against": 0,
+   "type": "SS",
+   "share": 0.35,
+   "lag_days": 8.0
+  },
+  {
+   "pred": "plaster",
+   "succ": "joinery",
+   "n": 74,
+   "against": 13,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "slab",
+   "succ": "wiring_device",
+   "n": 73,
+   "against": 0,
+   "type": "FF",
+   "share": 0.34,
+   "lag_days": 7.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "footing",
+   "n": 71,
+   "against": 30,
+   "type": "FS",
+   "share": 0.87,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "doors",
+   "succ": "waterproofing",
+   "n": 70,
+   "against": 1,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "backfill",
+   "n": 69,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "slab",
+   "succ": "fence",
+   "n": 69,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "footing",
+   "succ": "masonry",
+   "n": 65,
+   "against": 5,
+   "type": "SS",
+   "share": 0.46,
+   "lag_days": 8.0
+  },
+  {
+   "pred": "footing",
+   "succ": "rebar",
+   "n": 65,
+   "against": 30,
+   "type": "FS",
+   "share": 0.86,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "steel_frame",
+   "succ": "hvac",
+   "n": 65,
+   "against": 0,
+   "type": "SS",
+   "share": 0.38,
+   "lag_days": 10.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "tiling",
+   "n": 62,
+   "against": 0,
+   "type": "FF",
+   "share": 0.4,
+   "lag_days": 10.0
+  },
+  {
+   "pred": "blinding",
+   "succ": "tie_beam",
+   "n": 60,
+   "against": 23,
+   "type": "FS",
+   "share": 0.52,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "drainage_pipe",
+   "succ": "backfill",
+   "n": 58,
+   "against": 28,
+   "type": "FS",
+   "share": 0.41,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "conduit",
+   "succ": "tiling",
+   "n": 57,
+   "against": 0,
+   "type": "SS",
+   "share": 0.63,
+   "lag_days": 9.0
+  },
+  {
+   "pred": "slab",
+   "succ": "excavation",
+   "n": 56,
+   "against": 0,
+   "type": "SS",
+   "share": 0.43,
+   "lag_days": 5.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "steel_frame",
+   "n": 56,
+   "against": 11,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "steel_frame",
+   "succ": "plaster",
+   "n": 56,
+   "against": 0,
+   "type": "FF",
+   "share": 1.0,
+   "lag_days": 6.0
+  },
+  {
+   "pred": "tie_beam",
+   "succ": "slab",
+   "n": 55,
+   "against": 22,
+   "type": "FF",
+   "share": 0.53,
+   "lag_days": 10.0
+  },
+  {
+   "pred": "slab",
+   "succ": "footing",
+   "n": 51,
+   "against": 24,
+   "type": "FS",
+   "share": 0.96,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "tie_beam",
+   "succ": "plaster",
+   "n": 50,
+   "against": 0,
+   "type": "SS",
+   "share": 0.5,
+   "lag_days": 7.0
+  },
+  {
+   "pred": "mobilisation",
+   "succ": "water_pipe",
+   "n": 48,
+   "against": 21,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 45.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "tank",
+   "n": 46,
+   "against": 9,
+   "type": "SS",
+   "share": 0.43,
+   "lag_days": 5.0
+  },
+  {
+   "pred": "waterproofing",
+   "succ": "formwork",
+   "n": 44,
+   "against": 6,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "joinery",
+   "n": 42,
+   "against": 3,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "slab",
+   "succ": "joinery",
+   "n": 42,
+   "against": 0,
+   "type": "FF",
+   "share": 0.48,
+   "lag_days": 7.0
+  },
+  {
+   "pred": "water_heater",
+   "succ": "tank",
+   "n": 42,
+   "against": 0,
+   "type": "FF",
+   "share": 0.48,
+   "lag_days": 5.0
+  },
+  {
+   "pred": "joinery",
+   "succ": "tank",
+   "n": 42,
+   "against": 1,
+   "type": "SS",
+   "share": 0.48,
+   "lag_days": 5.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "doors",
+   "n": 41,
+   "against": 2,
+   "type": "FS",
+   "share": 0.83,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "rebar",
+   "n": 40,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "panel_board",
+   "succ": "doors",
+   "n": 36,
+   "against": 18,
+   "type": "SS",
+   "share": 0.5,
+   "lag_days": 2.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "water_heater",
+   "n": 36,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 10.0
+  },
+  {
+   "pred": "tank",
+   "succ": "slab",
+   "n": 35,
+   "against": 3,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "steel_frame",
+   "succ": "wiring",
+   "n": 34,
+   "against": 2,
+   "type": "FS",
+   "share": 0.97,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "excavation",
+   "succ": "wiring",
+   "n": 34,
+   "against": 0,
+   "type": "SS",
+   "share": 0.97,
+   "lag_days": 5.0
+  },
+  {
+   "pred": "sog",
+   "succ": "rebar",
+   "n": 34,
+   "against": 0,
+   "type": "SS",
+   "share": 0.5,
+   "lag_days": 2.0
+  },
+  {
+   "pred": "wiring",
+   "succ": "backfill",
+   "n": 33,
+   "against": 0,
+   "type": "SS",
+   "share": 0.97,
+   "lag_days": 6.0
+  },
+  {
+   "pred": "waterproofing",
+   "succ": "backfill",
+   "n": 32,
+   "against": 0,
+   "type": "FS",
+   "share": 0.69,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "external_paving",
+   "succ": "column",
+   "n": 32,
+   "against": 0,
+   "type": "FS",
+   "share": 0.5,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "windows",
+   "succ": "testing",
+   "n": 31,
+   "against": 12,
+   "type": "FS",
+   "share": 0.97,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "water_heater",
+   "succ": "testing",
+   "n": 31,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "tie_beam",
+   "succ": "conduit",
+   "n": 30,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "hvac",
+   "succ": "conduit",
+   "n": 30,
+   "against": 9,
+   "type": "FS",
+   "share": 0.8,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "steel_frame",
+   "succ": "panel_board",
+   "n": 29,
+   "against": 0,
+   "type": "FS",
+   "share": 0.66,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "light_fixture",
+   "succ": "waterproofing",
+   "n": 29,
+   "against": 13,
+   "type": "FS",
+   "share": 0.66,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "column",
+   "succ": "conduit",
+   "n": 28,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "tank",
+   "succ": "testing",
+   "n": 28,
+   "against": 0,
+   "type": "FS",
+   "share": 0.93,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "masonry",
+   "succ": "painting",
+   "n": 28,
+   "against": 3,
+   "type": "FS",
+   "share": 0.89,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "painting",
+   "succ": "backfill",
+   "n": 28,
+   "against": 6,
+   "type": "SS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "blinding",
+   "succ": "slab",
+   "n": 27,
+   "against": 10,
+   "type": "SS",
+   "share": 0.48,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "screed",
+   "succ": "footing",
+   "n": 27,
+   "against": 0,
+   "type": "SS",
+   "share": 0.37,
+   "lag_days": 1.0
+  },
+  {
+   "pred": "column",
+   "succ": "panel_board",
+   "n": 26,
+   "against": 3,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "footing",
+   "succ": "tank",
+   "n": 25,
+   "against": 3,
+   "type": "FS",
+   "share": 0.96,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "wiring_device",
+   "succ": "drainage_pipe",
+   "n": 25,
+   "against": 3,
+   "type": "FS",
+   "share": 0.56,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "tie_beam",
+   "succ": "wiring",
+   "n": 25,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 1.0
+  },
+  {
+   "pred": "conduit",
+   "succ": "drainage_pipe",
+   "n": 25,
+   "against": 3,
+   "type": "SS",
+   "share": 0.92,
+   "lag_days": 14.0
+  },
+  {
+   "pred": "slab",
+   "succ": "conduit",
+   "n": 24,
+   "against": 11,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 14.0
+  },
+  {
+   "pred": "testing",
+   "succ": "column",
+   "n": 24,
+   "against": 6,
+   "type": "SS",
+   "share": 0.5,
+   "lag_days": 2.5
+  },
+  {
+   "pred": "painting",
+   "succ": "tie_beam",
+   "n": 23,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "hvac",
+   "succ": "backfill",
+   "n": 23,
+   "against": 0,
+   "type": "FS",
+   "share": 0.83,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "footing",
+   "succ": "tie_beam",
+   "n": 23,
+   "against": 1,
+   "type": "FF",
+   "share": 0.52,
+   "lag_days": 1.0
+  },
+  {
+   "pred": "waterproofing",
+   "succ": "testing",
+   "n": 22,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "windows",
+   "succ": "hvac",
+   "n": 22,
+   "against": 0,
+   "type": "FS",
+   "share": 0.95,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "external_paving",
+   "succ": "drainage_pipe",
+   "n": 22,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "formwork",
+   "succ": "backfill",
+   "n": 22,
+   "against": 0,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "formwork",
+   "succ": "external_paving",
+   "n": 22,
+   "against": 7,
+   "type": "FF",
+   "share": 0.55,
+   "lag_days": 2.0
+  },
+  {
+   "pred": "water_pipe",
+   "succ": "waterproofing",
+   "n": 21,
+   "against": 2,
+   "type": "FS",
+   "share": 0.76,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "wiring_device",
+   "succ": "panel_board",
+   "n": 21,
+   "against": 3,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "doors",
+   "succ": "tie_beam",
+   "n": 21,
+   "against": 0,
+   "type": "FS",
+   "share": 0.95,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "steel_frame",
+   "succ": "sog",
+   "n": 21,
+   "against": 6,
+   "type": "FS",
+   "share": 0.43,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "blinding",
+   "succ": "formwork",
+   "n": 20,
+   "against": 2,
+   "type": "FS",
+   "share": 0.7,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "fire",
+   "succ": "doors",
+   "n": 20,
+   "against": 7,
+   "type": "SS",
+   "share": 0.75,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "steel_frame",
+   "succ": "column",
+   "n": 20,
+   "against": 4,
+   "type": "FS",
+   "share": 1.0,
+   "lag_days": 0.0
+  },
+  {
+   "pred": "fence",
+   "succ": "formwork",
+   "n": 20,
+   "against": 0,
+   "type": "SS",
+   "share": 0.6,
+   "lag_days": 8.5
+  }
+ ],
+ "source": "73 real P6 schedules"
+}
