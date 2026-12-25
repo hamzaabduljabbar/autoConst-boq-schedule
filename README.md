@@ -47,4 +47,4 @@ Copy (or link) the folder into your Claude skills folder (`~/.claude/skills/boq-
 ## License
 AutoConst Source Available License - free to use, not to resell. See [LICENSE](LICENSE).
 
-Built by Hamza Jabbar / AutoConst - [hamzajabbar.online](https://hamzajabbar.online)
+Built by Hamza Jabbar / AutoConst - [thehamzajabbar.com](https://thehamzajabbar.com)
